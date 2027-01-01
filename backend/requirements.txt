@@ -10,7 +10,7 @@ email-validator>=2.0.0
 sse-starlette>=1.6.0
 python-multipart>=0.0.18
 asyncpg>=0.30.0
-psycopg2-binary>=2.9.9
+psycopg2-binary>=2.9.13
 
 # --- 2. Quantitative Mathematics & Machine Learning ---
 numpy>=1.24.0
