@@ -1,0 +1,2544 @@
+{
+ "code": "000000",
+ "message": null,
+ "messageDetail": null,
+ "data": {
+  "catalogs": [
+   {
+    "catalogId": 48,
+    "parentCatalogId": null,
+    "icon": "https://public.bnbstatic.com/image/cms/content/body/202505/d3201bf0be35bb246b65a767221410e0.png",
+    "catalogName": "New Cryptocurrency Listing",
+    "description": null,
+    "catalogType": 1,
+    "total": 2279,
+    "articles": [
+     {
+      "id": 286228,
+      "code": "a1a7996170f246da90ea49f199a61bcd",
+      "title": "Binance Will Add 4 bStocks Tokenized Securities as Collateral Asset - 2026-10-07",
+      "type": 1,
+      "releaseDate": 1791345608051
+     },
+     {
+      "id": 286225,
+      "code": "9c34999b27234dfe9c43d2ac33cebde4",
+      "title": "Binance Exchange Adds JPMorgan Chase (JPMB), Eli Lilly (LLYB), Securitize Corp (SECZB) and StablecoinX Inc (USDEB) bStocks Trading Pairs on Binance Spot/Convert - 2026-10-07",
+      "type": 1,
+      "releaseDate": 1791342006945
+     },
+     {
+      "id": 286171,
+      "code": "ea19450f515843098a5d5e55fc6e3589",
+      "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-10-06)",
+      "type": 1,
+      "releaseDate": 1791267328410
+     },
+     {
+      "id": 286040,
+      "code": "6bd26adeb6f742fe88eb72faca183566",
+      "title": "Binance Futures Will Launch USDⓈ-Margined CTUSDT Perpetual Contract (2026-10-01)",
+      "type": 1,
+      "releaseDate": 1790836201040
+     },
+     {
+      "id": 285916,
+      "code": "1a94597986cf476f939609c02b87ee79",
+      "title": "Binance Will Add 7 bStocks Tokenized Securities as Collateral Asset - 2026-09-30",
+      "type": 1,
+      "releaseDate": 1790739001555
+     },
+     {
+      "id": 285915,
+      "code": "172e44302d6143578e40acc48570a2e5",
+      "title": "Binance Exchange Adds Adobe (ADBEB), Forward Industries (FWDIB), Hewlett Packard (HPEB), PDD Holdings (PDDB), SharonAI (SHAZB), Wendy's (WENB) and Zoom (ZMB) bStocks Trading Pairs on Binance Spot/Convert - 2026-09-30",
+      "type": 1,
+      "releaseDate": 1790737204692
+     },
+     {
+      "id": 285781,
+      "code": "0c6ea14ba89b451db6ec9ec364045d22",
+      "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-09-29)",
+      "type": 1,
+      "releaseDate": 1790657101338
+     },
+     {
+      "id": 285671,
+      "code": "d3a2cc0c1b5f42a2aee9a8bda2bd8e94",
+      "title": "Binance Adds 5 Stocks on Binance Stock Trading - 2026-09-28",
+      "type": 1,
+      "releaseDate": 1790589613103
+     },
+     {
+      "id": 285606,
+      "code": "d4c5a66cdce246cc952d13bab215b688",
+      "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-09-28)",
+      "type": 1,
+      "releaseDate": 1790570707051
+     },
+     {
+      "id": 285530,
+      "code": "1718842b00ee41479c763ef27b6312f0",
+      "title": "Binance Will Add Hyperliquid (HYPE) on Earn, Buy Crypto, Convert, VIP Loan & Margin",
+      "type": 1,
+      "releaseDate": 1790246704777
+     },
+     {
+      "id": 285492,
+      "code": "d49de208bb6d4a26b02677d7c3d89b5d",
+      "title": "Binance Will List Hyperliquid (HYPE) with Seed Tag Applied",
+      "type": 1,
+      "releaseDate": 1790235038608
+     },
+     {
+      "id": 285396,
+      "code": "8bd2b3a7684749bba472e71fc3ad8043",
+      "title": "Binance Futures Will Launch OURAUSDT USDⓈ-Margined Perpetual Contract Pre-IPO Trading (2026-09-23)",
+      "type": 1,
+      "releaseDate": 1790147746848
+     },
+     {
+      "id": 285340,
+      "code": "c61f3c18a3004f968b53fb09841f7bc7",
+      "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Asset - 2026-09-23",
+      "type": 1,
+      "releaseDate": 1790141402080
+     },
+     {
+      "id": 285327,
+      "code": "3cc589ca05904ca28e6ddebeb14148db",
+      "title": "Binance Exchange Adds Axe Compute (AGPUB), AMC Entertainment (AMCB) and Cypherpunk Technologies (CYPHB) bStocks Trading Pairs on Binance Spot/Convert - 2026-09-23",
+      "type": 1,
+      "releaseDate": 1790139601336
+     },
+     {
+      "id": 285324,
+      "code": "4f6c7be7767b4e29bb837dea4650ac7a",
+      "title": "Binance Margin Will Add New Pairs - 2026-09-23",
+      "type": 1,
+      "releaseDate": 1790137801911
+     },
+     {
+      "id": 285191,
+      "code": "7379b99aa0f349a49c3b3feca1b4bbd6",
+      "title": "Binance Futures Will Launch MOONSHOTUSDT USDⓈ-Margined Perpetual Contract Pre-IPO Trading (2026-09-22)",
+      "type": 1,
+      "releaseDate": 1790062264920
+     },
+     {
+      "id": 285082,
+      "code": "e92a42b474e344a69b620dcee1e9c987",
+      "title": "Notice on New Trading Pairs & Trading Bots Services on Binance Spot - 2026-09-22",
+      "type": 1,
+      "releaseDate": 1789983001032
+     },
+     {
+      "id": 285067,
+      "code": "a0adb246c4a24f108fd0d1f51dfd3d1d",
+      "title": "Binance Adds 25 Stocks on Binance Stock Trading - 2026-09-21",
+      "type": 1,
+      "releaseDate": 1789974001157
+     },
+     {
+      "id": 285011,
+      "code": "533eb2f3998a43e3a34df310998bee48",
+      "title": "Binance Futures Will Launch USDBRLUSDT USDⓈ-Margined TradFi Perpetual Contract (2026-09-21)",
+      "type": 1,
+      "releaseDate": 1789740003166
+     },
+     {
+      "id": 284923,
+      "code": "fcd1b50824c04192b80091599c452ee8",
+      "title": "Binance Futures Will List USDⓈ-M & COIN-M Quarterly 0326 Delivery Contracts",
+      "type": 1,
+      "releaseDate": 1789718412684
+     },
+     {
+      "id": 284909,
+      "code": "3c2b63c9c3e44d40b8cec99961166fe8",
+      "title": "Binance Futures Will Launch Multiple USDⓈ-Margined Perpetual Contracts (2026-09-18)",
+      "type": 1,
+      "releaseDate": 1789714803437
+     },
+     {
+      "id": 284888,
+      "code": "7df43402f0094e79b293bd7fbb574474",
+      "title": "Binance Will Support the Broadcom (AVGO), Invesco QQQ Trust (QQQ), Meta (META), and Seagate (STX) Cash Dividend Distribution via bStocks",
+      "type": 1,
+      "releaseDate": 1789707610872
+     },
+     {
+      "id": 284660,
+      "code": "a5bf03abedaa4430b1fd04aa760e491b",
+      "title": "Binance Will Add 2 bStocks Tokenized Securities as Collateral Asset - 2026-09-16",
+      "type": 1,
+      "releaseDate": 1789533009513
+     },
+     {
+      "id": 284643,
+      "code": "da7f14dd847f436ea92330a024ce0245",
+      "title": "Binance Exchange Adds GoPro (GPROB) and Reddit (RDDTB) bStocks Trading Pairs on Binance Spot/Convert - 2026-09-16",
+      "type": 1,
+      "releaseDate": 1789527600968
+     },
+     {
+      "id": 284450,
+      "code": "437f116183e243ce8759ac8cc580881f",
+      "title": "Binance Will Add BNCB bStocks Tokenized Securities as Collateral Asset - 2026-09-14",
+      "type": 1,
+      "releaseDate": 1789378206783
+     },
+     {
+      "id": 284461,
+      "code": "d625f87897a843febc1f4c139740d875",
+      "title": "Binance Exchange Adds CEA Industries (BNCB) bStocks Trading Pair on Binance Spot/Convert - 2026-09-14",
+      "type": 1,
+      "releaseDate": 1789376404044
+     },
+     {
+      "id": 284214,
+      "code": "39fe3154675948fbb164b1e63e036629",
+      "title": "Binance Will Add 牛来 (牛来) on Earn, Buy Crypto, Convert, VIP Loan & Margin",
+      "type": 1,
+      "releaseDate": 1788963315144
+     },
+     {
+      "id": 284193,
+      "code": "6133e417dcfe43a8ad20c0db1b53c7e8",
+      "title": "Binance Will List 牛来 (牛来) with Seed Tag Applied",
+      "type": 1,
+      "releaseDate": 1788953419513
+     },
+     {
+      "id": 284124,
+      "code": "026d4dfdc82940a5924b22442bcb651e",
+      "title": "Binance Will Add 2 bStocks Tokenized Securities as Collateral Asset - 2026-09-09",
+      "type": 1,
+      "releaseDate": 1788937216577
+     },
+     {
+      "id": 284099,
+      "code": "7880bcb7f4744d8bbbba88cbbcd43124",
+      "title": "Binance Exchange Adds Salesforce (CRMB) and Hims & Hers Health (HIMSB) bStocks Trading Pairs on Binance Spot/Convert - 2026-09-09",
+      "type": 1,
+      "releaseDate": 1788922801882
+     },
+     {
+      "id": 283915,
+      "code": "ca3196e008da448da107d397bae0b4b0",
+      "title": "Binance Futures Will Launch USDⓈ-Margined PONSUSDT and 哈基米USDT Perpetual Contracts (2026-09-06)",
+      "type": 1,
+      "releaseDate": 1788674111414
+     },
+     {
+      "id": 283893,
+      "code": "b8c68539ef9f4925a8d97202d82d98e9",
+      "title": "Binance Will Add MarsCoin (MARSCOIN) on Earn, Buy Crypto, Convert, VIP Loan & Margin",
+      "type": 1,
+      "releaseDate": 1788525902072
+     },
+     {
+      "id": 283840,
+      "code": "c2eaa763831745b2b1701dab45e20225",
+      "title": "Binance Will List MarsCoin (MARSCOIN) with Seed Tag Applied",
+      "type": 1,
+      "releaseDate": 1788516901870
+     },
+     {
+      "id": 283773,
+      "code": "89a035c3ee0e4b7782bf0089323d8e78",
+      "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-09-07)",
+      "type": 1,
+      "releaseDate": 1788497186706
+     },
+     {
+      "id": 283746,
+      "code": "0ffd2dbcc12e4a968fbe7ccd2b4cc9f8",
+      "title": "Binance Futures Will Launch USDⓈ-Margined GPROUSDT Perpetual Contract (2026-09-03)",
+      "type": 1,
+      "releaseDate": 1788438625942
+     },
+     {
+      "id": 283671,
+      "code": "8f5c893fa654432883f481b120b0a016",
+      "title": "Binance Will Add 4 bStocks Tokenized Securities as Collateral Asset - 2026-09-02",
+      "type": 1,
+      "releaseDate": 1788341411613
+     },
+     {
+      "id": 283648,
+      "code": "989347def916494f98bf3ba5ec8f9557",
+      "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-09-02)",
+      "type": 1,
+      "releaseDate": 1788338705651
+     },
+     {
+      "id": 283642,
+      "code": "b3ba5cf68daf4264a1260c8da11eef6d",
+      "title": "Binance Exchange Adds 4 bStocks Trading Pairs on Binance Spot/Convert - 2026-09-02",
+      "type": 1,
+      "releaseDate": 1788337801247
+     },
+     {
+      "id": 283552,
+      "code": "4d9ae75c02114187b699cfe1380ac81e",
+      "title": "Binance Futures Will Launch USDⓈ-Margined MARSCOINUSDT Perpetual Contract (2026-09-01)",
+      "type": 1,
+      "releaseDate": 1788252305663
+     },
+     {
+      "id": 283470,
+      "code": "969a4628dd5d4a479c071b02175bae57",
+      "title": "Binance Futures Will Launch HK0625USDT USDⓈ-Margined Quanto Perpetual Contract (2026-09-01)",
+      "type": 1,
+      "releaseDate": 1788228901077
+     },
+     {
+      "id": 283381,
+      "code": "6e9e9784397745f4a49d3f69b1cfebda",
+      "title": "Binance Futures Will Launch USDⓈ-Margined 牛来USDT Perpetual Contract (2026-08-30)",
+      "type": 1,
+      "releaseDate": 1788078914398
+     },
+     {
+      "id": 283335,
+      "code": "32ac927d1cbe4aa3b527eca1c401a98f",
+      "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-08-28)",
+      "type": 1,
+      "releaseDate": 1787902209365
+     },
+     {
+      "id": 283323,
+      "code": "4fea39f8b6e54e1b88e388fc90ce323e",
+      "title": "Binance Adds bStocks to Spot Trading Bots and Extends Zero Maker Fee Promotion - 2026-08-28",
+      "type": 1,
+      "releaseDate": 1787882405563
+     },
+     {
+      "id": 283164,
+      "code": "8837d1a33b97422597c14d38ead5dc82",
+      "title": "Binance Will Add 1 bStocks Tokenized Securities as Collateral Asset - 2026-08-26",
+      "type": 1,
+      "releaseDate": 1787727601896
+     },
+     {
+      "id": 283120,
+      "code": "653dce6a74234b999d7a189c0fa49a80",
+      "title": "Binance Exchange Adds Trump Media & Technology Group (DJTB) bStocks on Binance Spot - 2026-08-26",
+      "type": 1,
+      "releaseDate": 1787706002034
+     },
+     {
+      "id": 283101,
+      "code": "9bf3e55d2add4e74a6c644b899864413",
+      "title": "Notice on New Trading Pairs & Trading Bots Services on Binance Spot - 2026-08-26",
+      "type": 1,
+      "releaseDate": 1787652008383
+     },
+     {
+      "id": 283053,
+      "code": "bda2e5ae3e3d46718a14a493521f6078",
+      "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-08-25)",
+      "type": 1,
+      "releaseDate": 1787632201817
+     },
+     {
+      "id": 282805,
+      "code": "3e662272597c44b7939f5db5c8c86d4f",
+      "title": "Binance Futures Will Launch UNITREEUSDT USDⓈ-Margined Perpetual Contract (2026-08-19)",
+      "type": 1,
+      "releaseDate": 1787106609387
+     },
+     {
+      "id": 282552,
+      "code": "0872245db74c4daaabd4f11984ba52c1",
+      "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-08-17 & 2026-08-18)",
+      "type": 1,
+      "releaseDate": 1786932925476
+     },
+     {
+      "id": 282311,
+      "code": "343eff2647754fb1bd0664bba24e9a36",
+      "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-08-14)",
+      "type": 1,
+      "releaseDate": 1786605305015
+     }
+    ],
+    "catalogs": []
+   },
+   {
+    "catalogId": 49,
+    "parentCatalogId": null,
+    "icon": "https://public.bnbstatic.com/image/cms/content/body/202505/1c644f6be4cad5a1c149e7318d85e9ff.png",
+    "catalogName": "Latest Binance News",
+    "description": null,
+    "catalogType": 1,
+    "total": 4442,
+    "articles": [
+     {
+      "id": 286353,
+      "code": "0dfee98051814fccb9f18ce49b8425bb",
+      "title": "Binance Will Extend the Monitoring Tag to Include BICO & CVC on 2026-10-09",
+      "type": 1,
+      "releaseDate": 1791529214078
+     },
+     {
+      "id": 286189,
+      "code": "74c7657a53f141e8b2d584bf44e6dd87",
+      "title": "Update on the Collateral Ratio Under Cross Margin and Portfolio Margin (2026-10-09)",
+      "type": 1,
+      "releaseDate": 1791279001366
+     },
+     {
+      "id": 286150,
+      "code": "857a0d3d304045c4bf633885d4ec4707",
+      "title": "Binance Will Support Marvell Technology (MRVL) and Oracle Corporation (ORCL) Cash Dividend Distribution via bStocks",
+      "type": 1,
+      "releaseDate": 1791262801912
+     },
+     {
+      "id": 286102,
+      "code": "21b54c9e5d1d44268cd2607aba8cd3a6",
+      "title": "Updates on International Virtual Asset Transfer Procedures in Brazil",
+      "type": 1,
+      "releaseDate": 1790946020325
+     },
+     {
+      "id": 285944,
+      "code": "00c1d7068e6a473684e5ea9596fafc8e",
+      "title": "Binance Earn Yield Arena: Earn Up to 5,888 USDC With This Week's New Limited-Time Offers! (2026-09-30)",
+      "type": 1,
+      "releaseDate": 1790751601479
+     },
+     {
+      "id": 285909,
+      "code": "a06effca2686446a9d81ff112d5ba371",
+      "title": "Binance Pay Brings PayPay QR Payments to Tourists in Japan with Limited-Time 10% Discount!",
+      "type": 1,
+      "releaseDate": 1790735409202
+     },
+     {
+      "id": 285862,
+      "code": "2200ab5284594d8a8b8239326e3d1fff",
+      "title": "Update on the Collateral Ratio & Leverage Under Cross Margin and Portfolio Margin (2026-10-02)",
+      "type": 1,
+      "releaseDate": 1790672415285
+     },
+     {
+      "id": 285822,
+      "code": "d37b03802940482caef784f3fb5e4f80",
+      "title": "Update on the Margin Tiers of USDⓈ-M Perpetual Contracts (2026-10-02)",
+      "type": 1,
+      "releaseDate": 1790665202508
+     },
+     {
+      "id": 285735,
+      "code": "fd194d0fda6e44f2af6bc6333f61600f",
+      "title": "Important Updates on Dividend Adjustment Process of SAMSUNGUSDT TradFi Perpetual Contract (2026-09-28)",
+      "type": 1,
+      "releaseDate": 1790599507313
+     },
+     {
+      "id": 285620,
+      "code": "1ea1d5c29a0a4c2c8c7f4c4e947c07f2",
+      "title": "Binance Will Support the SpaceX (SPCXB) Airdrop for MarsCoin (MARSCOIN) Holders and the Invesco QQQ Trust (QQQB) Airdrop for 牛来 (牛来) Holders",
+      "type": 1,
+      "releaseDate": 1790572421004
+     },
+     {
+      "id": 285514,
+      "code": "723a243a436148368e631a93b7a056b2",
+      "title": "Trade KES with Zero Fees on Binance P2P for a Limited Time",
+      "type": 1,
+      "releaseDate": 1790236821058
+     },
+     {
+      "id": 285465,
+      "code": "e9841ff40041405e8bf164b43e89289f",
+      "title": "Introducing Hold to Earn: Earn Up to 4.75% APR by Holding U, USDe, and USDS in Binance Wallet",
+      "type": 1,
+      "releaseDate": 1790161201107
+     },
+     {
+      "id": 285384,
+      "code": "59d5ee68f2d84d4a9a731c53c281ce00",
+      "title": "Binance Earn Yield Arena: Share $200K RLUSD Rewards With This Week’s New Limited-Time Offers! (2026-09-23)",
+      "type": 1,
+      "releaseDate": 1790148600000
+     },
+     {
+      "id": 285306,
+      "code": "a89e0f0e426846b78cd0898922eae806",
+      "title": "Binance Earn: Subscribe to PLUME Flexible Products to Share 70 BNB in APR Boost Giveaway",
+      "type": 1,
+      "releaseDate": 1790132401445
+     },
+     {
+      "id": 285292,
+      "code": "01cbe42ead1e4f1a9382363754d2eb5a",
+      "title": "Binance Funding Account to be Renamed “Stocks Account”; User Crypto Balance in Funding Account to be Migrated to Spot Account",
+      "type": 1,
+      "releaseDate": 1790128817678
+     },
+     {
+      "id": 285248,
+      "code": "fdb068f493444efba6cc979dec9a3955",
+      "title": "Update on the Collateral Ratio Under Cross Margin and Portfolio Margin (2026-09-25)",
+      "type": 1,
+      "releaseDate": 1790068503114
+     },
+     {
+      "id": 285183,
+      "code": "de15b9501a8f43e1aece2cbe7f3809de",
+      "title": "Update on the Margin Tiers of USDⓈ-M Perpetual Contracts (2026-09-25)",
+      "type": 1,
+      "releaseDate": 1790060401360
+     },
+     {
+      "id": 285111,
+      "code": "e545908b7db841a8a8fe05b77a6a250d",
+      "title": "Binance Will Support the Direxion Daily Semiconductor Bull 3X Shares (SOXL) Cash Dividend Distribution via bStocks",
+      "type": 1,
+      "releaseDate": 1790039477746
+     },
+     {
+      "id": 285085,
+      "code": "7ddb0038f14e4fa08f4cbbd7dd29d00f",
+      "title": "Binance Will Support the Direxion Daily Semiconductor Bear 3X Shares (SOXS), Direxion Daily MU Bull 2X Shares (MUU), ProShares UltraPro QQQ (TQQQ), and ProShares UltraPro Short QQQ (SQQQ) Cash Dividend Distribution via bStocks",
+      "type": 1,
+      "releaseDate": 1789984801679
+     },
+     {
+      "id": 285072,
+      "code": "81b8ea1e9eaf45759c43b17c66aa068d",
+      "title": "Binance bStocks Margin Collateral Is Now Available to All Users",
+      "type": 1,
+      "releaseDate": 1789977604190
+     },
+     {
+      "id": 284872,
+      "code": "f4438b4bd1fa4f8983d1b4da3fc3d14f",
+      "title": "Binance Futures Will End Last Price Protected Period on USDⓈ-Margined ONEUSDT Perpetual Contract (2026-09-17)",
+      "type": 1,
+      "releaseDate": 1789653258130
+     },
+     {
+      "id": 284857,
+      "code": "fc27940513794d51ae30024abdc4daae",
+      "title": "Notice on New Stocks on Binance Stock Recurring Buy - 2026-09-17",
+      "type": 1,
+      "releaseDate": 1789639210982
+     },
+     {
+      "id": 284790,
+      "code": "6a97520f20e040b0b5f87c72460b8ed5",
+      "title": "Binance Will Support the SPDR S&P 500 ETF (SPY) Cash Dividend Distribution via bStocks",
+      "type": 1,
+      "releaseDate": 1789630201227
+     },
+     {
+      "id": 284737,
+      "code": "a361fe26eb1a47178f5145dad81f17e0",
+      "title": "Binance Capital Connect Expands to KYC-Verified VIP Level 3+ Users",
+      "type": 1,
+      "releaseDate": 1789546501783
+     },
+     {
+      "id": 284651,
+      "code": "a06661d077ac421cbbcecdfdb24592d0",
+      "title": "Binance System Upgrade Notice (2026-09-22)",
+      "type": 1,
+      "releaseDate": 1789538401444
+     },
+     {
+      "id": 284657,
+      "code": "0f33f12bfe5a47b0a6eb875fd3243ea3",
+      "title": "Updates on Tick Size for Spot Trading Pairs (2026-09-23)",
+      "type": 1,
+      "releaseDate": 1789534805310
+     },
+     {
+      "id": 284653,
+      "code": "2b19feada63c4f97b05322298f4121cb",
+      "title": "Updates on Tick Size for Multiple USDⓈ-M Perpetual Futures Contracts (2026-09-17)",
+      "type": 1,
+      "releaseDate": 1789531206728
+     },
+     {
+      "id": 284584,
+      "code": "390301281fa84012b654ddbe811f9a53",
+      "title": "Update on the Collateral Ratio Under Cross Margin and Portfolio Margin (2026-09-18)",
+      "type": 1,
+      "releaseDate": 1789462810558
+     },
+     {
+      "id": 284537,
+      "code": "53398822f8294af2b8b3b61d749d50de",
+      "title": "Binance Will Support the Taiwan Semiconductor Manufacturing Company Limited (TSM) and Salesforce (CRM) Cash Dividend Distribution via bStocks",
+      "type": 1,
+      "releaseDate": 1789448413760
+     },
+     {
+      "id": 284483,
+      "code": "f69c05ebdba7422e9c614685abe84dc5",
+      "title": "Important Updates on Trading Hours and Price Index Calculation Mode of Commodity-Based TradFi Perpetual Contracts (2026-09-15)",
+      "type": 1,
+      "releaseDate": 1789438558627
+     },
+     {
+      "id": 284480,
+      "code": "cd6fcd5ebc764ccd811187e155f1a5b9",
+      "title": "Binance Earn Launches ETF Wealth Management: One-Stop TradFi Asset Allocation for Users",
+      "type": 1,
+      "releaseDate": 1789437624001
+     },
+     {
+      "id": 284446,
+      "code": "3ec6e08666ad41cc9f20c318f5f4e9e1",
+      "title": "Binance Pay Onchain: Business Infrastructure for Crypto Onramp, Onchain Payments and Agent Payments",
+      "type": 1,
+      "releaseDate": 1789372801175
+     },
+     {
+      "id": 284315,
+      "code": "6e2425e25780417eb22ab26dc78411cc",
+      "title": "DYOR Just Got Upgraded: Track New On-Chain Metrics for Binance Alpha Tokens",
+      "type": 1,
+      "releaseDate": 1789038001189
+     },
+     {
+      "id": 284288,
+      "code": "58fc95e4414949e98e2755457d740261",
+      "title": "Binance Stock Trading Introduces Recurring Buy Feature",
+      "type": 1,
+      "releaseDate": 1789032603538
+     },
+     {
+      "id": 284107,
+      "code": "67d127357c034cbd9945abbff1c8ceb5",
+      "title": "Binance Earn Yield Arena: Share Up to $200K in BNB Rewards With This Week’s New Limited-Time Offers! (2026-09-09)",
+      "type": 1,
+      "releaseDate": 1788926412927
+     },
+     {
+      "id": 284028,
+      "code": "58b63eb8dd664487910a7cdcb7fc0c23",
+      "title": "Update on the Collateral Ratio & Leverage Under Cross Margin and Portfolio Margin (2026-09-11)",
+      "type": 1,
+      "releaseDate": 1788858004057
+     },
+     {
+      "id": 284023,
+      "code": "2adc4f459022496db814a96b93215a1e",
+      "title": "Update on the Margin Tiers of USDⓈ-M Perpetual Contracts (2026-09-12)",
+      "type": 1,
+      "releaseDate": 1788847201284
+     },
+     {
+      "id": 284008,
+      "code": "aff73212559d4951945600e973240c52",
+      "title": "Binance Futures Will Adjust the Funding Interval of Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-09-10)",
+      "type": 1,
+      "releaseDate": 1788833715871
+     },
+     {
+      "id": 284003,
+      "code": "0b09732805ac4a548f9fcd461bb13cf0",
+      "title": "Introducing Binance AI: Join the Beta and Shape the Future of Trading",
+      "type": 1,
+      "releaseDate": 1788782405472
+     },
+     {
+      "id": 283934,
+      "code": "2e512ed88fb64a34be4c9e38e1233991",
+      "title": "Binance Futures Will End Last Price Protected Period on USDⓈ-Margined TACUSDT Perpetual Contract (2026-09-07)",
+      "type": 1,
+      "releaseDate": 1788745508128
+     },
+     {
+      "id": 283791,
+      "code": "59c847eea19149369c3bf4b01edfa6df",
+      "title": "Binance Will Extend the Monitoring Tag to Include AVA, GNS, SCR & TOWNS on 2026-09-04",
+      "type": 1,
+      "releaseDate": 1788508806500
+     },
+     {
+      "id": 283788,
+      "code": "eba63ef89a68449088dd16725a2e5a0d",
+      "title": "Binance Will Support the Western Digital (WDC) and NVIDIA (NVDA) Cash Dividend Distribution via bStocks",
+      "type": 1,
+      "releaseDate": 1788501604155
+     },
+     {
+      "id": 283623,
+      "code": "68eb952fbf3e4abbb105c78ed6c406e6",
+      "title": "Binance Futures Will Adjust the Funding Interval of Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-09-04)",
+      "type": 1,
+      "releaseDate": 1788333313359
+     },
+     {
+      "id": 283607,
+      "code": "046ec37b1f2e4a708ef81fdf3e7ef59f",
+      "title": "Binance Earn Yield Arena: Share Up to $200K in BNB Rewards With This Week’s New Limited-Time Offers! (2026-09-02)",
+      "type": 1,
+      "releaseDate": 1788318021297
+     },
+     {
+      "id": 283536,
+      "code": "1f12c2c6cc2b43aa941e382dfc19c417",
+      "title": "Update on the Collateral Ratio Under Cross Margin and Portfolio Margin (2026-09-04)",
+      "type": 1,
+      "releaseDate": 1788253208143
+     },
+     {
+      "id": 283530,
+      "code": "30d76b73e55e463d8b3b6898f74bf0e5",
+      "title": "Binance Launches Stock Options — Trade U.S. Stocks and ETF Options with Physical Settlement",
+      "type": 1,
+      "releaseDate": 1788251405871
+     },
+     {
+      "id": 283407,
+      "code": "1bf42a37f8dd4642a73e6cef78440eec",
+      "title": "Binance Will Support the Qualcomm Incorporated (QCOM), PayPal (PYPL) and Alphabet (GOOGL) Cash Dividend Distribution via bStocks",
+      "type": 1,
+      "releaseDate": 1788152407941
+     },
+     {
+      "id": 283353,
+      "code": "1e9c1d2dff0b4d48a04c09f84a39fcb8",
+      "title": "Important Updates on Mark Price Calculation of TradFi Perpetual Contracts (2026-08-31)",
+      "type": 1,
+      "releaseDate": 1787906719516
+     },
+     {
+      "id": 283264,
+      "code": "e6295b96910149e88c6647b2d612e242",
+      "title": "Binance Futures Will Apply Last Price Protected Mechanism on USDⓈ-Margined TACUSDT Perpetual Contract (2026-08-27)",
+      "type": 1,
+      "releaseDate": 1787822103077
+     },
+     {
+      "id": 283177,
+      "code": "976184f11cda4cfeb7717379177de027",
+      "title": "Binance Will Support the Corning Incorporated (GLW) and Goldman Sachs Group (GS) Cash Dividend Distribution via bStocks",
+      "type": 1,
+      "releaseDate": 1787734807511
+     }
+    ],
+    "catalogs": []
+   },
+   {
+    "catalogId": 93,
+    "parentCatalogId": null,
+    "icon": "https://public.bnbstatic.com/image/cms/content/body/202505/e15292967d819d422e0bab0a6389797b.png",
+    "catalogName": "Latest Activities",
+    "description": null,
+    "catalogType": 1,
+    "total": 3178,
+    "articles": [
+     {
+      "id": 286409,
+      "code": "008b71e5fc82428a9b5947fbc3757791",
+      "title": "Binance Alpha Trading Competition: Trade Stable (STABLE) and Share $200K Worth of Rewards (2026-10-09)",
+      "type": 1,
+      "releaseDate": 1791543605873
+     },
+     {
+      "id": 286395,
+      "code": "f99ead6436ba4fb8ad92abc9d2fdce5c",
+      "title": "Spot Trading Tournament Season 4: Trade to Share Up to 400 BNB Token Vouchers",
+      "type": 1,
+      "releaseDate": 1791536406814
+     },
+     {
+      "id": 286337,
+      "code": "aa50d46ffef448f98c42f9272fcee663",
+      "title": "Binance Earn: Enjoy Up to 5% APR on USDC Flexible Products — Exclusive 5.5% APR for VIP Users with 200,000 USDC Tier (2026-10-09)",
+      "type": 1,
+      "releaseDate": 1791514812223
+     },
+     {
+      "id": 286314,
+      "code": "1bc71223e32b478b8c0995dab47ea57d",
+      "title": "New Users Exclusive: Subscribe to USDT Simple Earn Flexible Products to Enjoy 30% Bonus APR!",
+      "type": 1,
+      "releaseDate": 1791460807621
+     },
+     {
+      "id": 286320,
+      "code": "c0d20c76f1464506b607c66ae56dd726",
+      "title": "Binance Alpha Trading Competition: Trade Zest Protocol (ZEST) and Share $200K Worth of Rewards (2026-10-08)",
+      "type": 1,
+      "releaseDate": 1791457205541
+     },
+     {
+      "id": 286299,
+      "code": "473fb8d21dfe480a93eefc0cf7a8839f",
+      "title": "MET Trading Tournament: Trade to Share Up to 400 BNB Token Vouchers",
+      "type": 1,
+      "releaseDate": 1791450019724
+     },
+     {
+      "id": 286294,
+      "code": "d51ff145a65e49babb4478052cf495d0",
+      "title": "Next Stop - BBW: Bring Qualified Referrals to Earn Your Spot at Binance Blockchain Week 2026!",
+      "type": 1,
+      "releaseDate": 1791448203795
+     },
+     {
+      "id": 286292,
+      "code": "1fb55a34145a4f4b8f82407a766a5a2b",
+      "title": "Africa Exclusive: Merchant Referral Campaign - Earn 50 USDT Each on Binance P2P",
+      "type": 1,
+      "releaseDate": 1791446403094
+     },
+     {
+      "id": 286279,
+      "code": "c6f5ccd7407f40ac98ff0d38ea9dfa3e",
+      "title": "Trade Futures & Win: Complete Tasks to Share 200 BNB in Rewards!",
+      "type": 1,
+      "releaseDate": 1791363608296
+     },
+     {
+      "id": 286185,
+      "code": "2e9c4a3d133947f1b6a24daa43952256",
+      "title": "APAC Exclusive: Win a Fully Hosted Trip to Binance Blockchain Week 2026",
+      "type": 1,
+      "releaseDate": 1791277202305
+     },
+     {
+      "id": 286146,
+      "code": "197b9abe9a61458a8b191493b9f7e80c",
+      "title": "New User bStocks Convert Campaign: Join and Share a Reward Pool of Up to 110 SPCXB",
+      "type": 1,
+      "releaseDate": 1791248400000
+     },
+     {
+      "id": 286143,
+      "code": "d1bd48f85bc344c2a7b0dbe21f4509a2",
+      "title": "Binance Pay Exclusive: Get up to 20% Off Mobile Top-Ups in Selected Regions!",
+      "type": 1,
+      "releaseDate": 1791190801858
+     },
+     {
+      "id": 286129,
+      "code": "41e531ead6b44b35aca9e6821b37baf3",
+      "title": "Word of the Day: Test Your Knowledge on “Proactive Security Wins” to Unlock USDC Rewards!",
+      "type": 1,
+      "releaseDate": 1791169201573
+     },
+     {
+      "id": 286108,
+      "code": "7996a0800e93462b8373ec9f9bc24d09",
+      "title": "Binance Lite Loan Promotion Extended: Enjoy Simple Borrowing with 50% Off Service Fee!",
+      "type": 1,
+      "releaseDate": 1791165601573
+     },
+     {
+      "id": 286100,
+      "code": "271b588ed6e64723a3e05399310d61b2",
+      "title": "Binance Lifestyle Venezuela Cashback Campaign: Spend 5 USDT, Get 2 USDT Back",
+      "type": 1,
+      "releaseDate": 1790935202229
+     },
+     {
+      "id": 286073,
+      "code": "e0b21949852e4888949d009effcabda5",
+      "title": "PK Exclusive: Trading Rush - Trade, Invite and Unlock Rewards",
+      "type": 1,
+      "releaseDate": 1790859607043
+     },
+     {
+      "id": 286070,
+      "code": "a9a21d0533bf40158b3ec8a011f96ad3",
+      "title": "Binance Alpha Trading Competition: Trade Concrete (CT) and Share $200K Worth of Rewards (2026-10-01)",
+      "type": 1,
+      "releaseDate": 1790854213167
+     },
+     {
+      "id": 286063,
+      "code": "9745ace0eb7a42d396e22a711f907616",
+      "title": "Extension to the USD1 Airdrop Campaign (2026-10-02)",
+      "type": 1,
+      "releaseDate": 1790847010272
+     },
+     {
+      "id": 286067,
+      "code": "5fc0f803346b4b5085b0e1c5d16d8b2c",
+      "title": "Binance Academy Bitcoin Page: Complete Quiz to Earn BTC Rewards This October 2026!",
+      "type": 1,
+      "releaseDate": 1790845209533
+     },
+     {
+      "id": 286054,
+      "code": "4f85bc2331274dea97ac2a4f660e554c",
+      "title": "Binance Stocks Welcome Rewards: Transfer-In for Up to 12,000 USDC and Share from a $200,000-Valued NVDAB, MUB or QQQB Prize Pool",
+      "type": 1,
+      "releaseDate": 1790841609100
+     },
+     {
+      "id": 286015,
+      "code": "d3d40f07ad7d46d696b125ab9cbd4e84",
+      "title": "Join the Binance P2P Beginner-Merchant Handshake Campaign with 100% Maker Fee Rebate",
+      "type": 1,
+      "releaseDate": 1790827205229
+     },
+     {
+      "id": 286014,
+      "code": "1f52b0041a2a4f999185c1ea0fb64c30",
+      "title": "October Affiliate Dual-Star Program: Refer & Trade to Win iPhone 18 Series & Up to 12,000 USDC!",
+      "type": 1,
+      "releaseDate": 1790773208482
+     },
+     {
+      "id": 285976,
+      "code": "4a08577b7adc43a69b0728ace18e72bb",
+      "title": "Binance Alpha Trading Competition: Trade o1.exchange (O) and Share $200K Worth of Rewards (2026-09-30)",
+      "type": 1,
+      "releaseDate": 1790767805989
+     },
+     {
+      "id": 285961,
+      "code": "8fcb6bfcb540499b89f2b3b189b48d1b",
+      "title": "PUMP Trading Tournament: Trade to Share Up to 50,000,000 PUMP Token Vouchers",
+      "type": 1,
+      "releaseDate": 1790758801376
+     },
+     {
+      "id": 285946,
+      "code": "143edb7fd3204d1696b37ef752a6b032",
+      "title": "October Referral Tournament: Invite Friends, Climb the Leaderboard and Earn Up to 1,000 USDC in Token Vouchers",
+      "type": 1,
+      "releaseDate": 1790755201994
+     },
+     {
+      "id": 285902,
+      "code": "6a10e05242c843089e20ea7ba24ef33b",
+      "title": "Brazil New User Exclusive: Subscribe to USDC Simple Earn to Enjoy 15% APR!",
+      "type": 1,
+      "releaseDate": 1790684108801
+     },
+     {
+      "id": 285899,
+      "code": "c3296b46009f4cb5bdcdde8e2f60b38a",
+      "title": "LATAM New User Exclusive: Subscribe to USDC Simple Earn to Enjoy 30% APR During the Promotion Period!",
+      "type": 1,
+      "releaseDate": 1790683209599
+     },
+     {
+      "id": 285887,
+      "code": "d3ca65acb7f341c0a8f33ed21f44924c",
+      "title": "Binance Alpha Trading Competition: Trade Doppler Finance (XDP) and Share $200K Worth of Rewards (2026-09-29)",
+      "type": 1,
+      "releaseDate": 1790681406046
+     },
+     {
+      "id": 285868,
+      "code": "06c4ce710c514cabb9bd5a3c274f137e",
+      "title": "ALGO Trading Tournament: Trade to Share Up to 200,000 USDC Token Vouchers",
+      "type": 1,
+      "releaseDate": 1790674209177
+     },
+     {
+      "id": 285760,
+      "code": "29e6788e0ec64a1eab2ed4bf6e3d9e2e",
+      "title": "Binance Earn October Monthly Leaderboard: Earn Up to 5,888 USDC Rewards on Dual Investment",
+      "type": 1,
+      "releaseDate": 1790647200000
+     },
+     {
+      "id": 285597,
+      "code": "3bbe837e24a64b93811116d366954e0a",
+      "title": "Word of the Day: Test Your Knowledge on “IPOs Are Moving On-Chain” to Unlock USDC Rewards!",
+      "type": 1,
+      "releaseDate": 1790560804548
+     },
+     {
+      "id": 285576,
+      "code": "20ffd754d7414596aa065a23e23eabbd",
+      "title": "Binance Earn: Enjoy Up to 7% APR with USDT Flexible Products",
+      "type": 1,
+      "releaseDate": 1790305208936
+     },
+     {
+      "id": 285575,
+      "code": "9ed4dfcc0ed44d39bede2dda36cf4521",
+      "title": "Trade bStocks 24/7 and Win Up to 500 USDT in Token Vouchers",
+      "type": 1,
+      "releaseDate": 1790251205231
+     },
+     {
+      "id": 285556,
+      "code": "df0f5afc43aa4ef1b344eb92b75c2716",
+      "title": "Binance Alpha Trading Competition: Trade ChainOpera AI (COAI) and Share $200K Worth of Rewards (2026-09-24)",
+      "type": 1,
+      "releaseDate": 1790249407843
+     },
+     {
+      "id": 285533,
+      "code": "21e720bb81a14eb7b14ead890cdc20df",
+      "title": "The Binance Starter Carnival: Complete Tasks to Share $100,000 Worth of Rewards in BTC",
+      "type": 1,
+      "releaseDate": 1790247616775
+     },
+     {
+      "id": 285515,
+      "code": "7eb71f110bc44e81b56dbaef7d01ba78",
+      "title": "VTHO Trading Tournament: Trade to Share Up to 400 BNB Token Vouchers",
+      "type": 1,
+      "releaseDate": 1790240401699
+     },
+     {
+      "id": 285488,
+      "code": "3bd5e178205f4051bd008994c5a99363",
+      "title": "Hold RLUSD in Any Binance Accounts to Share $800,000 Rewards in XRP",
+      "type": 1,
+      "releaseDate": 1790217001380
+     },
+     {
+      "id": 285322,
+      "code": "7fb2f9ed343b41aca519ae60314aa548",
+      "title": "Binance Lifestyle Merchant Enrollment Campaign: Join and Earn Up to 100 USDT!",
+      "type": 1,
+      "releaseDate": 1790136002481
+     },
+     {
+      "id": 285264,
+      "code": "f155c695dcf243fd87f3e7cea7a48e5c",
+      "title": "Binance Alpha Trading Competition: Trade AEON (AEON) and Share $200K Worth of Rewards (2026-09-22)",
+      "type": 1,
+      "releaseDate": 1790076627625
+     },
+     {
+      "id": 285219,
+      "code": "b8ed81af5344412a8d18386f1515516d",
+      "title": "BABY Trading Tournament: Trade to Share Up to 400 BNB Token Vouchers",
+      "type": 1,
+      "releaseDate": 1790067602322
+     },
+     {
+      "id": 285056,
+      "code": "a3ded7ab12f74eaabb4ff384d3216108",
+      "title": "Word of the Day: Test Your Knowledge on “Keeps AI Agents in Check” to Unlock USDC Rewards!",
+      "type": 1,
+      "releaseDate": 1789956002142
+     },
+     {
+      "id": 285015,
+      "code": "cdb8c04b0d544d5399e0bb841d611eef",
+      "title": "September Back to Markets Class: Deposit, Trade & Share 3,500 USDC",
+      "type": 1,
+      "releaseDate": 1789740915302
+     },
+     {
+      "id": 284999,
+      "code": "5f657405ef7444ec894290dcdd574498",
+      "title": "Binance Alpha Trading Competition: Trade KiiChain (KII) and Share $100K Worth of Rewards (2026-09-18)",
+      "type": 1,
+      "releaseDate": 1789729212231
+     },
+     {
+      "id": 284943,
+      "code": "f8d62103d9864d689220dea43bee3b6e",
+      "title": "BANK Trading Tournament: Trade to Share Up to 400 BNB Token Vouchers",
+      "type": 1,
+      "releaseDate": 1789722010373
+     },
+     {
+      "id": 284862,
+      "code": "b5b07aeab3124b9b9e8fc714ee561d1a",
+      "title": "Binance Alpha Trading Competition: Trade Cap (CAP) and Share $100K Worth of Rewards (2026-09-17)",
+      "type": 1,
+      "releaseDate": 1789642804559
+     },
+     {
+      "id": 284844,
+      "code": "6a17368f88574ed59ca9bd7f9e70c510",
+      "title": "PROVE Trading Tournament: Trade to Share Up to 1,500,000 PROVE Token Vouchers",
+      "type": 1,
+      "releaseDate": 1789635608876
+     },
+     {
+      "id": 284811,
+      "code": "77f71cda5408460fa63879806020cc0c",
+      "title": "The Binance Starter Carnival: Gold Edition Pack - Share $200,000 Worth of Rewards",
+      "type": 1,
+      "releaseDate": 1789633801167
+     },
+     {
+      "id": 284761,
+      "code": "6cd02911b8284a969ecb44e57498e7f6",
+      "title": "Join Binance Wallet On-Chain Trade & Win Season 7: Trade on Arc to Win a Share of $200,000 in Rewards!",
+      "type": 1,
+      "releaseDate": 1789559109948
+     },
+     {
+      "id": 284755,
+      "code": "ad4b814a1bc64077ae0bfd8e7d3036dd",
+      "title": "You Invite, You Choose: Invite Friends & Pick Your Rewards From Crypto and bStocks Tokens!",
+      "type": 1,
+      "releaseDate": 1789556416837
+     },
+     {
+      "id": 284743,
+      "code": "b16c186b69d4405c83a4cafbea791bc0",
+      "title": "Trade Binance P2P, Get an iPhone 18 Pro & More",
+      "type": 1,
+      "releaseDate": 1789551012025
+     }
+    ],
+    "catalogs": []
+   },
+   {
+    "catalogId": 161,
+    "parentCatalogId": null,
+    "icon": "https://public.bnbstatic.com/image/cms/content/body/202505/a6322b2e7d81faf3f65a6d14c372995e.png",
+    "catalogName": "Delisting",
+    "description": null,
+    "catalogType": 1,
+    "total": 440,
+    "articles": [
+     {
+      "id": 286390,
+      "code": "56476c15963b4c0cb113ab0e22613c5c",
+      "title": "Binance Alpha Will Remove SUP, CUDIS, PYTHIA, BLUM, KIN, DN, GAIA, STRIKE, CDL, KO, VRA, EPT, SLX (SLIMEX), CAI (2026-10-09)",
+      "type": 1,
+      "releaseDate": 1791532805136
+     },
+     {
+      "id": 286016,
+      "code": "2f1a743334f044abbd82e34093c7b771",
+      "title": "Binance Futures Will Delist Multiple USDⓈ-M Perpetual Contracts (2026-10-05)",
+      "type": 1,
+      "releaseDate": 1790822713435
+     },
+     {
+      "id": 285827,
+      "code": "63415de54a164619aaaf245850349654",
+      "title": "Notice of Removal of Spot Trading Pairs - 2026-10-02",
+      "type": 1,
+      "releaseDate": 1790673300000
+     },
+     {
+      "id": 285823,
+      "code": "55310e70fc4b4d7c9fc4aa133700a958",
+      "title": "Binance Margin And Loans Token Delist on 2026-10-02",
+      "type": 1,
+      "releaseDate": 1790668801341
+     },
+     {
+      "id": 285338,
+      "code": "7d17add1ffe6416391f65a001734e1c7",
+      "title": "Binance Will Close UAH Deposits and Withdrawals via Fiat Trade UAH and Delist USDT/UAH Spot Trading Pair",
+      "type": 1,
+      "releaseDate": 1790146800000
+     },
+     {
+      "id": 285188,
+      "code": "262bbb7dcdc243b09e854742e57e1e8e",
+      "title": "Notice of Removal of Margin Trading Pairs - 2026-09-25",
+      "type": 1,
+      "releaseDate": 1790064001264
+     },
+     {
+      "id": 285157,
+      "code": "545ca5ad28254999b793bcf1ddd51f93",
+      "title": "Notice of Removal of Spot Trading Pairs - 2026-09-25",
+      "type": 1,
+      "releaseDate": 1790056800000
+     },
+     {
+      "id": 284618,
+      "code": "30b1347d97324180bb469c761e4eed5a",
+      "title": "Notice of Removal of Spot Trading Pairs - 2026-09-18",
+      "type": 1,
+      "releaseDate": 1789536600000
+     },
+     {
+      "id": 284587,
+      "code": "61e6132794e14f4495ba3314d2d1fc27",
+      "title": "Notice of Removal of Margin Trading Pairs - 2026-09-18",
+      "type": 1,
+      "releaseDate": 1789466415716
+     },
+     {
+      "id": 284259,
+      "code": "8e6fd91b79a34bddbd7643ef002db47e",
+      "title": "Binance Will Delist USDP on 2026-09-24",
+      "type": 1,
+      "releaseDate": 1789020012727
+     },
+     {
+      "id": 284062,
+      "code": "6951f54839734dfb93be3541756c6454",
+      "title": "Notice of Removal of Margin Trading Pairs and Collateral - 2026-09-11",
+      "type": 1,
+      "releaseDate": 1788863408750
+     },
+     {
+      "id": 284032,
+      "code": "b9198262dd5f4071a1119b9f52cbe00c",
+      "title": "Notice of Removal of Spot Trading Pairs - 2026-09-11",
+      "type": 1,
+      "releaseDate": 1788862500000
+     },
+     {
+      "id": 283832,
+      "code": "454b8004796c46a9b883cc7dab6d6e67",
+      "title": "Binance Alpha Will Remove MTP, BDXN, TALE, BOS, MAIGA, TIMI, SAROS, U (Union), SERAPH, RVV, AIAV, PENGUIN, ODOS, SN3 (2026-09-04)",
+      "type": 1,
+      "releaseDate": 1788510602234
+     },
+     {
+      "id": 283430,
+      "code": "6f1643be398749c5b79ac876e10df3d7",
+      "title": "Notice of Removal of Margin Trading Pairs - 2026-09-03",
+      "type": 1,
+      "releaseDate": 1788170403200
+     },
+     {
+      "id": 282887,
+      "code": "d72915ed7a60473b92f0818d959a227a",
+      "title": "Binance Will Delist ICX, SCRT, STORJ on 2026-09-03",
+      "type": 1,
+      "releaseDate": 1787205606608
+     },
+     {
+      "id": 282753,
+      "code": "fab1676df7fb464a9e4634c6f777659e",
+      "title": "Notice of Removal of Spot Trading Pairs - 2026-08-21",
+      "type": 1,
+      "releaseDate": 1787041800000
+     },
+     {
+      "id": 282688,
+      "code": "0a8103c40a4c4abb9c57724ed9d0a6c1",
+      "title": "Notice of Removal of Margin Trading Pairs - 2026-08-21",
+      "type": 1,
+      "releaseDate": 1786960813377
+     },
+     {
+      "id": 282003,
+      "code": "b2d783892ef54b4daddecf142076a8cf",
+      "title": "Notice of Removal of Spot Trading Pairs - 2026-08-14",
+      "type": 1,
+      "releaseDate": 1786434300000
+     },
+     {
+      "id": 281933,
+      "code": "948546d989254418a4646db8a6da18c5",
+      "title": "Binance Margin And Loan Will Delist BTTC & POWR on 2026-08-14",
+      "type": 1,
+      "releaseDate": 1786356004147
+     },
+     {
+      "id": 281584,
+      "code": "23504a5454d545998414c9ad3e8832f3",
+      "title": "Notice of Removal of Spot Trading Pairs - 2026-08-07",
+      "type": 1,
+      "releaseDate": 1785835800000
+     },
+     {
+      "id": 281375,
+      "code": "64cf7544b98e4f2ca7f54ba11fd72d9d",
+      "title": "Binance Will Delist ACX, HFT, PIVX, PYR, VANRY, VIC on 2026-08-17",
+      "type": 1,
+      "releaseDate": 1785727810683
+     },
+     {
+      "id": 281279,
+      "code": "40f303353b5f4789aba90dd972990f7e",
+      "title": "Notice Regarding the Removal of AEUR and Conversion of AEUR to EUR",
+      "type": 1,
+      "releaseDate": 1785376806252
+     },
+     {
+      "id": 281089,
+      "code": "3501cd0873414c2db75870813dccbd58",
+      "title": "Notice of Removal of Spot Trading Pairs - 2026-07-31",
+      "type": 1,
+      "releaseDate": 1785223800000
+     },
+     {
+      "id": 281020,
+      "code": "ecbbd582470a46df92a27b51322a6301",
+      "title": "Notice of Removal of Margin Trading Pairs - 2026-07-30",
+      "type": 1,
+      "releaseDate": 1785146414098
+     },
+     {
+      "id": 280636,
+      "code": "f0e3fc835b9545759e4279c64b200389",
+      "title": "Binance Futures Will Delist USDⓈ-M AERGOUSDT Perpetual Contract (2026-07-24)",
+      "type": 1,
+      "releaseDate": 1784643314244
+     },
+     {
+      "id": 280542,
+      "code": "c591721ed8494806bc3d7a2ae8f79170",
+      "title": "Notice of Removal of Spot Trading Pairs - 2026-07-24",
+      "type": 1,
+      "releaseDate": 1784619000000
+     },
+     {
+      "id": 280471,
+      "code": "71519fe12cd243bb96b46460e58f44f3",
+      "title": "Notice of Removal of Margin Trading Pairs - 2026-07-24",
+      "type": 1,
+      "releaseDate": 1784538005340
+     },
+     {
+      "id": 279872,
+      "code": "154a1621547b4862a56eebddf401bb95",
+      "title": "Notice of Removal of Spot Trading Pairs - 2026-07-17",
+      "type": 1,
+      "releaseDate": 1784012400000
+     },
+     {
+      "id": 279840,
+      "code": "148235767ff84acfb9096d60c6eedd01",
+      "title": "Notice of Removal of Margin Trading Pairs - 2026-07-17",
+      "type": 1,
+      "releaseDate": 1783936810276
+     },
+     {
+      "id": 279327,
+      "code": "277c0e32800b40c3b8ed88a46ceac791",
+      "title": "Notice of Removal of Spot Trading Pairs - 2026-07-10",
+      "type": 1,
+      "releaseDate": 1783415700000
+     },
+     {
+      "id": 279189,
+      "code": "2733031786ea4b2688696cf578ac339f",
+      "title": "Binance Margin And Loan Will Delist TST & IOTX on 2026-07-10",
+      "type": 1,
+      "releaseDate": 1783332001595
+     },
+     {
+      "id": 278778,
+      "code": "323b8b8ebe79436ca833cc1e870158af",
+      "title": "Updated Notice of Removal of Spot Trading Pairs - 2026-07-01",
+      "type": 1,
+      "releaseDate": 1782894611190
+     },
+     {
+      "id": 278720,
+      "code": "dc8c4b58f26549b1b629cbd254115dc0",
+      "title": "Binance Alpha Will Remove TTD, OIK, LUNAI, TOWN, VINU, PUP, CYPR, DGRAM (2026-06-30)",
+      "type": 1,
+      "releaseDate": 1782815410266
+     },
+     {
+      "id": 278637,
+      "code": "5a086ab9b6844ebd89838fbc8e5ac266",
+      "title": "Notice of Removal of Spot Trading Pairs - 2026-07-03",
+      "type": 1,
+      "releaseDate": 1782804600000
+     },
+     {
+      "id": 278398,
+      "code": "b703403f123b4d95af7222431d053c7c",
+      "title": "Binance Margin And Loan Will Delist HOT, THE on 2026-07-03",
+      "type": 1,
+      "releaseDate": 1782716408506
+     },
+     {
+      "id": 278301,
+      "code": "a9c1a7bb97064c69a660316bff39f2bd",
+      "title": "Binance Will Delist ALCX, ARDR, NFP, POND on 2026-07-10",
+      "type": 1,
+      "releaseDate": 1782464415053
+     },
+     {
+      "id": 278283,
+      "code": "5702f93568604ea7bfd2f4233f054bd1",
+      "title": "Binance Futures Will Delist USDⓈ-Margined IPUSDT and IPUSDC Perpetual Contracts (2026-06-28)",
+      "type": 1,
+      "releaseDate": 1782406806669
+     },
+     {
+      "id": 277894,
+      "code": "f91d022b57e549a19bab454148082694",
+      "title": "Notice of Removal of Spot Trading Pairs - 2026-06-26",
+      "type": 1,
+      "releaseDate": 1782203400000
+     },
+     {
+      "id": 277781,
+      "code": "51ca50f3c3ed444eacec1fa46ffdbcde",
+      "title": "Notice of Removal of Margin Trading Pairs - 2026-06-26",
+      "type": 1,
+      "releaseDate": 1782118811009
+     },
+     {
+      "id": 277436,
+      "code": "2ce2c4973d85405a9bb5fffc475c99dc",
+      "title": "Binance Will Extend the Monitoring Tag to Include ACT, BLUR, PIVX & QKC on 2026-06-18",
+      "type": 1,
+      "releaseDate": 1781766018693
+     },
+     {
+      "id": 277105,
+      "code": "965d2d68914b4f95b57ac426ea9e497e",
+      "title": "Notice of Removal of Spot Trading Pairs - 2026-06-19",
+      "type": 1,
+      "releaseDate": 1781601300000
+     },
+     {
+      "id": 277028,
+      "code": "0ca7d76b3b5a42c390262ad4d23e4ff9",
+      "title": "Notice of Removal of Margin Trading Pairs - 2026-06-19",
+      "type": 1,
+      "releaseDate": 1781521202097
+     },
+     {
+      "id": 276498,
+      "code": "b150e2ec801b4be1addd89533b8f6217",
+      "title": "Notice of Removal of Spot Trading Pairs - 2026-06-12",
+      "type": 1,
+      "releaseDate": 1780993800000
+     },
+     {
+      "id": 276427,
+      "code": "d5d69ae4b2f0497aa45d06da33796f9d",
+      "title": "Binance Margin And Loan Will Delist XNO, IQ, QUICK, DGB on 2026-06-12",
+      "type": 1,
+      "releaseDate": 1780912804311
+     },
+     {
+      "id": 276280,
+      "code": "24aced8c698649d9a552a47eeead5e34",
+      "title": "Binance Will Delist COS, D, HIGH, MBOX on 2026-06-19",
+      "type": 1,
+      "releaseDate": 1780642807472
+     },
+     {
+      "id": 276263,
+      "code": "02dd55ca2aa74d1cb34fe65d461df2b7",
+      "title": "Binance Will Cease Support for Selected Stocks on 2026-06-05",
+      "type": 1,
+      "releaseDate": 1780628401333
+     },
+     {
+      "id": 275780,
+      "code": "38737d4df3a8429d88bed7f057d03297",
+      "title": "Notice of Removal of Spot Trading Pairs - 2026-06-05",
+      "type": 1,
+      "releaseDate": 1780377300000
+     },
+     {
+      "id": 275687,
+      "code": "af69ba2e070e48a29fcc12515fc60742",
+      "title": "Notice of Removal of Margin Trading Pairs - 2026-06-05",
+      "type": 1,
+      "releaseDate": 1780306205389
+     },
+     {
+      "id": 275485,
+      "code": "318ddd21e0ee4e3690633b5ccd5e41d9",
+      "title": "Binance Alpha Will Remove DIGI, K, SKI, JOJO, PLAYSOLANA, 恶俗企鹅, PAL, TYCOON, HIPPO, LN, BNBXBT, BOOM  (2026-05-29)",
+      "type": 1,
+      "releaseDate": 1780034402285
+     },
+     {
+      "id": 275108,
+      "code": "eff79d1a82d74b4d9811d90fb2daf899",
+      "title": "Notice of Removal of Spot Trading Pairs - 2026-05-29",
+      "type": 1,
+      "releaseDate": 1779782400000
+     }
+    ],
+    "catalogs": []
+   },
+   {
+    "catalogId": 157,
+    "parentCatalogId": null,
+    "icon": "https://public.bnbstatic.com/image/cms/content/body/202505/e4eea861bcbce3a1333de7cb07bdb059.png",
+    "catalogName": "Maintenance Updates",
+    "description": null,
+    "catalogType": 1,
+    "total": 607,
+    "articles": [
+     {
+      "id": 286285,
+      "code": "02453f0ae9c5420a93c8b4ad9c6a2155",
+      "title": "Binance Will Support Scheduled Upgrade for Stock Trading Services - 2026-10-10",
+      "type": 1,
+      "releaseDate": 1791428416558
+     },
+     {
+      "id": 286259,
+      "code": "b109477116f6463a91151946e9ac0fdf",
+      "title": "Binance Has Completed the Stargate Finance (STG) Token Merge to LayerZero (ZRO)",
+      "type": 1,
+      "releaseDate": 1791360004055
+     },
+     {
+      "id": 286096,
+      "code": "7b65382a718f45a4979035bfdb0e6115",
+      "title": "Binance Will Support Scheduled Upgrade for Stock Trading Services - 2026-10-03",
+      "type": 1,
+      "releaseDate": 1790931600000
+     },
+     {
+      "id": 285796,
+      "code": "a3ebd62569d4471cb0a36093bf6b814f",
+      "title": "Binance Will Support the Ronin (RONIN) Network Upgrade & Hard Fork - 2026-10-07",
+      "type": 1,
+      "releaseDate": 1790733600000
+     },
+     {
+      "id": 285644,
+      "code": "aecf597c273541e6bbbdcb3616740dbc",
+      "title": "Binance Will Support the Base Network Upgrade & Hard Fork - 2026-09-30",
+      "type": 1,
+      "releaseDate": 1790578803876
+     },
+     {
+      "id": 285480,
+      "code": "cdda842e109445a8a3a6217714957a86",
+      "title": "Binance Will Support Scheduled Upgrade for Stock Trading Services - 2026-09-26",
+      "type": 1,
+      "releaseDate": 1790229600000
+     },
+     {
+      "id": 285442,
+      "code": "d775fbc2fd7e4394a393c19ae7a1d8bb",
+      "title": "Binance Will Support the Injective (INJ) Network Upgrade & Hard Fork - 2026-09-24",
+      "type": 1,
+      "releaseDate": 1790218800000
+     },
+     {
+      "id": 285426,
+      "code": "343ad3d991c64b27842482f1fb1fe11c",
+      "title": "Binance Will Support the Zilliqa (ZIL) Network Migration",
+      "type": 1,
+      "releaseDate": 1790154006195
+     },
+     {
+      "id": 285028,
+      "code": "83868fe2f87f458896173ccd7c1e9f10",
+      "title": "Binance Will Support the Terra (LUNA) Network Upgrade - 2026-09-21",
+      "type": 1,
+      "releaseDate": 1789959600000
+     },
+     {
+      "id": 284966,
+      "code": "6ae0b717acbe4df587348fedb911aea3",
+      "title": "Binance Completes the USDT Contract Swap on Optimism Network - 2026-09-18",
+      "type": 1,
+      "releaseDate": 1789725608157
+     },
+     {
+      "id": 284926,
+      "code": "0c1e8975f48d42c4b856c113926c5fdd",
+      "title": "Binance Will Support the Stargate Finance (STG) Token Merge to LayerZero (ZRO)",
+      "type": 1,
+      "releaseDate": 1789720201456
+     },
+     {
+      "id": 284785,
+      "code": "c698ce2017a649a89c4ee8b776bbec46",
+      "title": "Binance Wallet System Upgrade Notice (2026-09-22)",
+      "type": 1,
+      "releaseDate": 1789628419135
+     },
+     {
+      "id": 284764,
+      "code": "60d9115a95ed4855ad70af192e996aef",
+      "title": "Binance Completes Integration of USDC (USDC) on Arc Network, Opens Deposits - 2026-09-16",
+      "type": 1,
+      "releaseDate": 1789560002777
+     },
+     {
+      "id": 284503,
+      "code": "ee7fc19aec9b44dcbeac0d5c28a545cc",
+      "title": "Binance Will Support the Vana (VANA) Network Upgrade & Hard Fork - 2026-09-21",
+      "type": 1,
+      "releaseDate": 1789524000000
+     },
+     {
+      "id": 284407,
+      "code": "134703caeb664402bb71c023be94c01c",
+      "title": "Binance Will Support the USDT Contract Swap on Optimism Network - 2026-09-17",
+      "type": 1,
+      "releaseDate": 1789358401327
+     },
+     {
+      "id": 284362,
+      "code": "2f29d4d90183482c88ac366c0c8ec576",
+      "title": "Binance Will Support Scheduled Upgrade for Stock Trading Services - 2026-09-12",
+      "type": 1,
+      "releaseDate": 1789100106095
+     },
+     {
+      "id": 284357,
+      "code": "ec5e6f6e8d9344bc96d4fe97135a0245",
+      "title": "Binance Will Support Scheduled Upgrade for Stock Trading Services - 2026-09-12",
+      "type": 1,
+      "releaseDate": 1789099200000
+     },
+     {
+      "id": 284170,
+      "code": "a54104320a2d4132a5d2349eaa8d1385",
+      "title": "Binance Will Support the Vechain (VET) Network Upgrade & Hard Fork - 2026-09-16",
+      "type": 1,
+      "releaseDate": 1789095600000
+     },
+     {
+      "id": 284110,
+      "code": "d2c05abe570040659f7fa18085ae728d",
+      "title": "Binance Completes Integration of United Stables (U) on Robinhood Chain Network, Opens Deposits and Withdrawals - 2026-09-09",
+      "type": 1,
+      "releaseDate": 1788930010649
+     },
+     {
+      "id": 283941,
+      "code": "fdba2c4b50484cd183dbde38a33b53e9",
+      "title": "Binance Will Cease Support for Deposits and Withdrawals of Tokens on Selected Networks - 2026-09-14 & 2026-10-14",
+      "type": 1,
+      "releaseDate": 1788764400900
+     },
+     {
+      "id": 283770,
+      "code": "724edc3393b549839fccc5e8ac7c7ab9",
+      "title": "Binance Will Support Scheduled Upgrade for Stock Trading Services - 2026-09-05",
+      "type": 1,
+      "releaseDate": 1788490808087
+     },
+     {
+      "id": 283427,
+      "code": "665bd5c72a414130bfe4843f5b48456c",
+      "title": "Binance Will Discontinue Mainnet Support of BounceBit (BB)",
+      "type": 1,
+      "releaseDate": 1788159600000
+     },
+     {
+      "id": 283126,
+      "code": "b5042f457dd343e78b294cb4dd932cf5",
+      "title": "Wallet Maintenance for Ethereum Network (ETH) - 2026-08-27",
+      "type": 1,
+      "releaseDate": 1787716801278
+     },
+     {
+      "id": 282883,
+      "code": "e9a7c2479fb843dcba2e134c8ced17d0",
+      "title": "Binance Will Support Scheduled Upgrade for Stock Trading Services - 2026-08-22",
+      "type": 1,
+      "releaseDate": 1787194810389
+     },
+     {
+      "id": 282650,
+      "code": "a6c007c2fc1442f49b4e89e208dcba06",
+      "title": "Binance Will Support the Conflux Network (CFX) Network Upgrade & Hard Fork - 2026-08-24",
+      "type": 1,
+      "releaseDate": 1787022000000
+     },
+     {
+      "id": 282630,
+      "code": "cf9abf155ac442d497ca06214fa2a525",
+      "title": "Wallet Maintenance for BNB Smart Chain (BEP20) - 2026-08-20",
+      "type": 1,
+      "releaseDate": 1786950011250
+     },
+     {
+      "id": 282567,
+      "code": "88bffafafce74335948d99ca51418a6c",
+      "title": "Binance Will Support the KITE (KITE) Contract Swap",
+      "type": 1,
+      "releaseDate": 1786935603878
+     },
+     {
+      "id": 282402,
+      "code": "c40f5716388d4626882dda61adaa3136",
+      "title": "Binance Will Cease Support for Deposits and Withdrawals of Tokens on Selected Networks - 2026-08-21",
+      "type": 1,
+      "releaseDate": 1786690802608
+     },
+     {
+      "id": 282213,
+      "code": "828c7b1f90ae4eb6ab8a2d0507c68e15",
+      "title": "Binance Will Support the Ontology (ONT) Network Upgrade & Hard Fork - 2026-08-20",
+      "type": 1,
+      "releaseDate": 1786600800000
+     },
+     {
+      "id": 281959,
+      "code": "c12e6b1a453b4a6b9d081d6b31869b50",
+      "title": "Wallet Maintenance for Tron Network (TRX) - 2026-08-13",
+      "type": 1,
+      "releaseDate": 1786431602120
+     },
+     {
+      "id": 281886,
+      "code": "2ebf4147341f4b6a9b446ffb0eb8f11b",
+      "title": "Binance Completes Integration of Lista (LISTA) on Ethereum (ERC20) Network, Opens Deposits - 2026-08-11",
+      "type": 1,
+      "releaseDate": 1786428000000
+     },
+     {
+      "id": 281814,
+      "code": "5030295cd6b0462db6b2ad495be7eca6",
+      "title": "Binance Completes Integration of Momentum (MMT) on BNB Smart Chain (BEP20) Network, Opens Deposits and Withdrawals - 2026-08-07",
+      "type": 1,
+      "releaseDate": 1786082400000
+     },
+     {
+      "id": 281796,
+      "code": "8ef2a1f9af5d40269a0243dd07204a10",
+      "title": "Binance Will Support Scheduled Upgrade for Stock Trading Services - 2026-08-08",
+      "type": 1,
+      "releaseDate": 1785988810360
+     },
+     {
+      "id": 281454,
+      "code": "f88dcd0cfacb4bc6bd28d03e20b1aebc",
+      "title": "Wallet Maintenance for USDC Withdrawals on SEIEVM Network - 2026-08-04",
+      "type": 1,
+      "releaseDate": 1785726003794
+     },
+     {
+      "id": 281299,
+      "code": "ce01cf43c17e4ee9ab535eaf9974e9a2",
+      "title": "Binance Will Support Scheduled Upgrade for Stock Trading Services - 2026-08-01",
+      "type": 1,
+      "releaseDate": 1785380401597
+     },
+     {
+      "id": 281137,
+      "code": "770bb19eebe74661aea4cba0ca111b36",
+      "title": "Binance Will Support the BNB Smart Chain (BEP20) Network Upgrade & Hard Fork - 2026-07-30 & 2026-08-25",
+      "type": 1,
+      "releaseDate": 1785304802391
+     },
+     {
+      "id": 281069,
+      "code": "8949bb4e308143b3bd0813198f0109c8",
+      "title": "Binance Convert Scheduled Maintenance for Infrastructure Upgrade - 2026-08-01",
+      "type": 1,
+      "releaseDate": 1785211200983
+     },
+     {
+      "id": 281066,
+      "code": "d2155100ab5e46269f59d1a18ecbb838",
+      "title": "Binance Will Discontinue Mainnet Support of Sophon (SOPH)",
+      "type": 1,
+      "releaseDate": 1785209406024
+     },
+     {
+      "id": 280691,
+      "code": "e563344e3a88400d96e296ac6fdd6ad4",
+      "title": "Binance Will Support the Polygon (POL) Network Upgrade & Hard Fork - 2026-07-29",
+      "type": 1,
+      "releaseDate": 1784786400000
+     },
+     {
+      "id": 280803,
+      "code": "4bf10c19cd314b3bbef4f3cf52ead90a",
+      "title": "Binance Will Support Scheduled Upgrade for Stock Trading Services - 2026-07-25",
+      "type": 1,
+      "releaseDate": 1784779203764
+     },
+     {
+      "id": 280656,
+      "code": "b87ca2b300b24a448b1cbce9400f9400",
+      "title": "Wallet Maintenance for Tron Network (TRX) - 2026-07-23",
+      "type": 1,
+      "releaseDate": 1784696403648
+     },
+     {
+      "id": 280504,
+      "code": "5f6b47cf7cfa46c58b74d5c6d2717632",
+      "title": "Binance Will Support the Zcash (ZEC) Network Upgrade & Hard Fork - 2026-07-28",
+      "type": 1,
+      "releaseDate": 1784613600000
+     },
+     {
+      "id": 280451,
+      "code": "c73b5b014270473abc2f61d85d65bee3",
+      "title": "Binance Will Discontinue Mainnet Support of Moonriver (MOVR) and Moonbeam (GLMR)",
+      "type": 1,
+      "releaseDate": 1784516417051
+     },
+     {
+      "id": 280225,
+      "code": "b532337d8e754c559195ef8826900f1b",
+      "title": "Binance Will Support the Cardano (ADA) Network Upgrade & Hard Fork - 2026-07-18",
+      "type": 1,
+      "releaseDate": 1784268000000
+     },
+     {
+      "id": 279897,
+      "code": "8c312fa105e143dfb7a48f374a54c982",
+      "title": "Wallet Maintenance for Ethereum Network (ETH) - 2026-07-16",
+      "type": 1,
+      "releaseDate": 1784008807368
+     },
+     {
+      "id": 279686,
+      "code": "a75ff0fdfbd048c4ba170e3c4f6234c7",
+      "title": "Binance Will Support the Moonbeam (GLMR) Network Upgrade - 2026-07-13",
+      "type": 1,
+      "releaseDate": 1783911600000
+     },
+     {
+      "id": 279266,
+      "code": "e5697b33b3c24ddbbff06d2dc121379c",
+      "title": "Binance Completes Integration of Solv Protocol (SOLV) on Ethereum (ERC20) Network, Opens Deposits and Withdrawals - 2026-07-08",
+      "type": 1,
+      "releaseDate": 1783490400000
+     },
+     {
+      "id": 279232,
+      "code": "77242b14da1f47a5b0feff2c14de7734",
+      "title": "Binance Will Support the Metal DAO (MTL) Network Upgrade & Hard Fork - 2026-07-08",
+      "type": 1,
+      "releaseDate": 1783479600000
+     },
+     {
+      "id": 279470,
+      "code": "dc35df7976ed46e197ec9111b13f5084",
+      "title": "Binance Will Support Scheduled Upgrade for Stock Trading Services - 2026-07-11",
+      "type": 1,
+      "releaseDate": 1783476002160
+     },
+     {
+      "id": 279353,
+      "code": "25fc54a006ab4244b2212f2568f9473d",
+      "title": "Binance Will Cease Support for Deposits and Withdrawals of Tokens on Selected Networks - 2026-07-14",
+      "type": 1,
+      "releaseDate": 1783414801946
+     }
+    ],
+    "catalogs": []
+   },
+   {
+    "catalogId": 51,
+    "parentCatalogId": null,
+    "icon": "https://public.bnbstatic.com/image/cms/content/body/202505/2831e38ac3f498dab0516159076eafa6.png",
+    "catalogName": "API Updates",
+    "description": null,
+    "catalogType": 1,
+    "total": 81,
+    "articles": [
+     {
+      "id": 278116,
+      "code": "fbd5537d093949369e2aca778db0a7b2",
+      "title": "Notice on Binance Spot API Update (2026-06-25)",
+      "type": 1,
+      "releaseDate": 1782352802372
+     },
+     {
+      "id": 257054,
+      "code": "c98d2ab635314a3b92cdb89ba69d021f",
+      "title": "Notice on Binance Spot API Update (2025-11-18)",
+      "type": 1,
+      "releaseDate": 1763451001226
+     },
+     {
+      "id": 252060,
+      "code": "7ae395540d4249f5af959e79c7cea64f",
+      "title": "Binance Futures API Updates (2025-10-09)",
+      "type": 1,
+      "releaseDate": 1760009173003
+     },
+     {
+      "id": 242625,
+      "code": "a72645c63e4a4062b77db52b86fef1bb",
+      "title": "Introducing Binance Announcements WebSocket: Subscribe to Get Real-Time Updates and Promotions",
+      "type": 1,
+      "releaseDate": 1753664401603
+     },
+     {
+      "id": 215285,
+      "code": "37f316ef883f4f739ba2cc821a3002fb",
+      "title": "Binance Futures API Updates (2024-10-30)",
+      "type": 1,
+      "releaseDate": 1729591223290
+     },
+     {
+      "id": 214867,
+      "code": "753c0ebc710c4084a06a845dd959dd6f",
+      "title": "Binance Earn Enables API Functionality for SOL Staking",
+      "type": 1,
+      "releaseDate": 1729216807163
+     },
+     {
+      "id": 214547,
+      "code": "7e4e2c0c841c4eefa1fcdeb3340c23a2",
+      "title": "Binance USDⓈ-M Futures WebSocket System Upgrade Notice (2024-10-17)",
+      "type": 1,
+      "releaseDate": 1728968401616
+     },
+     {
+      "id": 214125,
+      "code": "b0603a39015843c7accdfcbb0037e67f",
+      "title": "Binance COIN-M Futures WebSocket System Upgrade Notice (2024-10-10)",
+      "type": 1,
+      "releaseDate": 1728435600000
+     },
+     {
+      "id": 212461,
+      "code": "64f4a57787d1443a89b3a2220335dd60",
+      "title": "Binance COIN-M Futures WebSocket System Upgrade Notice (2024-09-26)",
+      "type": 1,
+      "releaseDate": 1727150440184
+     },
+     {
+      "id": 209364,
+      "code": "f2809259702b46f7abdc9c97b977908f",
+      "title": "Introducing TRADE_LITE for USDⓈ-M Futures Websocket (2024-09-03)",
+      "type": 1,
+      "releaseDate": 1724832001222
+     },
+     {
+      "id": 208133,
+      "code": "b29a6b12ff754d37adf96e833ff57153",
+      "title": "Binance Futures API Service Upgrade (2024-08-21)",
+      "type": 1,
+      "releaseDate": 1723792505216
+     },
+     {
+      "id": 208110,
+      "code": "56e4eb40e3f249db8b7ea7d7324925c8",
+      "title": "Binance API Key System Upgrade Notice (2024-08-19)",
+      "type": 1,
+      "releaseDate": 1723777208827
+     },
+     {
+      "id": 207266,
+      "code": "0301491cff254832ba07ef78b04fe6b2",
+      "title": "Binance Spot API Service Upgrade (2024-08-08)",
+      "type": 1,
+      "releaseDate": 1722943811268
+     },
+     {
+      "id": 202791,
+      "code": "b0f0521cae72477583edcc1dcbb62180",
+      "title": "Binance Spot API Service Upgrade (2024-06-18)",
+      "type": 1,
+      "releaseDate": 1718271003386
+     },
+     {
+      "id": 202232,
+      "code": "93735c55146340468e4f4550b0f32fba",
+      "title": "Binance Spot API Service Upgrade (2024-06-06)",
+      "type": 1,
+      "releaseDate": 1717641002689
+     },
+     {
+      "id": 198254,
+      "code": "e889594b0ed34b6e982239830a70959d",
+      "title": "Binance USDⓈ-M Futures WebSocket System Upgrade Notice (2024-04-23)",
+      "type": 1,
+      "releaseDate": 1713420003078
+     },
+     {
+      "id": 196380,
+      "code": "82cac9341a4246b1adc5668033a4eebf",
+      "title": "Binance Spot API to Increase Request Weight Limits (2024-04-04)",
+      "type": 1,
+      "releaseDate": 1712058361680
+     },
+     {
+      "id": 195155,
+      "code": "249d2626215a4c2b8c447f48ad2fce07",
+      "title": "Binance Spot API Service Upgrade (2024-03-20)",
+      "type": 1,
+      "releaseDate": 1710831639063
+     },
+     {
+      "id": 192788,
+      "code": "4e547a89eea644d8b6c678f6fb400c01",
+      "title": "Updates on Binance Loans SAPI Endpoints (2024-02-27)",
+      "type": 1,
+      "releaseDate": 1709028614914
+     },
+     {
+      "id": 192700,
+      "code": "a354b8f234e54477b088536aa1d3fe4e",
+      "title": "Binance Dual Investment Enables API Functionality",
+      "type": 1,
+      "releaseDate": 1709010910265
+     },
+     {
+      "id": 191488,
+      "code": "016d12d087b0405e9d3c0e7f5a9696ab",
+      "title": "Updates on Binance Futures WebSocket Domains (2024-02-29)",
+      "type": 1,
+      "releaseDate": 1707891002899
+     },
+     {
+      "id": 188209,
+      "code": "a1868c686ce7448da8c3061a82a87b0c",
+      "title": "Updates on Binance Margin SAPI Endpoints (2024-03-31)",
+      "type": 1,
+      "releaseDate": 1704771003861
+     },
+     {
+      "id": 187207,
+      "code": "d098c1f6c844488d947b475c7ee620ba",
+      "title": "Binance Margin Adds New WebSocket Domain (2023-12-27)",
+      "type": 1,
+      "releaseDate": 1703652902669
+     },
+     {
+      "id": 186934,
+      "code": "f67bd5ba9a4a424fbae268c4c9725f8a",
+      "title": "Updates on Binance ETH Staking SAPI Endpoints",
+      "type": 1,
+      "releaseDate": 1703559914502
+     },
+     {
+      "id": 183585,
+      "code": "a9eb5f629afd46b48a4f3f24d31b9bb5",
+      "title": "Binance Spot API to Increase Single Account Order Rate Limit",
+      "type": 1,
+      "releaseDate": 1700559358709
+     },
+     {
+      "id": 183214,
+      "code": "2be0f69c92fe40b894e06f51f8b4a001",
+      "title": "Updates on Binance Futures WebSocket Domains (2023-12-15)",
+      "type": 1,
+      "releaseDate": 1700106607808
+     },
+     {
+      "id": 179717,
+      "code": "2d9ecb65fca94594b8aac65268ef4783",
+      "title": "Binance Spot API to Increase Request Weight Limits (2023-10-19)",
+      "type": 1,
+      "releaseDate": 1697162407525
+     },
+     {
+      "id": 177673,
+      "code": "8060cafe466b4d2c87c79a37a0757aeb",
+      "title": "Updates on Binance Simple Earn SAPI Endpoints (2023-09-21)",
+      "type": 1,
+      "releaseDate": 1695273304748
+     },
+     {
+      "id": 176849,
+      "code": "0fc3560788c74e6290ca9dd285974b32",
+      "title": "Binance Spot Launches “Smart Order Routing (SOR)” Experimental Trading Feature for API Users",
+      "type": 1,
+      "releaseDate": 1694590534569
+     },
+     {
+      "id": 175391,
+      "code": "32916877372243d69154c345200e34b8",
+      "title": "Binance Futures Launches Self-Trade Prevention (STP) Function for USDⓈ-Margined Futures on API",
+      "type": 1,
+      "releaseDate": 1693297535653
+     },
+     {
+      "id": 175290,
+      "code": "5fdf9bb375374dea8a27b3da8924ed23",
+      "title": "Binance Flexible Loan Introduces SAPI Endpoints",
+      "type": 1,
+      "releaseDate": 1693207801605
+     },
+     {
+      "id": 174492,
+      "code": "9820396bf54644c39e666b4780622846",
+      "title": "Binance Spot API to Increase Request Weight Limits",
+      "type": 1,
+      "releaseDate": 1692270002142
+     },
+     {
+      "id": 173682,
+      "code": "971be9ba64c24dd1a56f942eff74845a",
+      "title": "Binance Margin Launches Margin Special API Keys for Lower-Latency Connection",
+      "type": 1,
+      "releaseDate": 1691651111734
+     },
+     {
+      "id": 170578,
+      "code": "6811b3e0da104d77b6fb178e053b887c",
+      "title": "Binance Futures Historical Order API Updates",
+      "type": 1,
+      "releaseDate": 1689768018777
+     },
+     {
+      "id": 170377,
+      "code": "30372026b6af4fbbb9b38ab5c3f91755",
+      "title": "Binance Now Supports Ed25519 API Keys (2023-07-19)",
+      "type": 1,
+      "releaseDate": 1689750005289
+     },
+     {
+      "id": 169573,
+      "code": "c0250022fed440e0be7c3a388b08d9be",
+      "title": "Binance Earn Enables API Functionality for Simple Earn & ETH Staking",
+      "type": 1,
+      "releaseDate": 1689300006253
+     },
+     {
+      "id": 167421,
+      "code": "4c01775bad1f42b9b85abe20fcf2b2c5",
+      "title": "Binance Auto-Invest Enables API Functionality",
+      "type": 1,
+      "releaseDate": 1687861203612
+     },
+     {
+      "id": 166196,
+      "code": "f56a9afff26843c588391ba77ca7486c",
+      "title": "Binance Liquid Swap Upgrades Pool Prices WebSocket",
+      "type": 1,
+      "releaseDate": 1686749501018
+     },
+     {
+      "id": 161710,
+      "code": "24b9c69eda514cb4b73fa79831da005c",
+      "title": "Binance API Key System Upgrade Notice (2023-05-17)",
+      "type": 1,
+      "releaseDate": 1684119004165
+     },
+     {
+      "id": 159365,
+      "code": "6f450412c2d1472ba30c007dd4dd1a91",
+      "title": "Binance Spot Launches TWAP (Time-Weighted Average Price) on API",
+      "type": 1,
+      "releaseDate": 1682647288624
+     },
+     {
+      "id": 148534,
+      "code": "a6274f9d2e0845068eaff7ef21afd793",
+      "title": "Binance API Key System Upgrade Notice (2023-02-09)",
+      "type": 1,
+      "releaseDate": 1675735205190
+     },
+     {
+      "id": 147646,
+      "code": "312fd0112fb44635b397c116e56d8f84",
+      "title": "Binance Spot Launches Self-Trade Prevention (STP) Function on API",
+      "type": 1,
+      "releaseDate": 1674627924907
+     },
+     {
+      "id": 145867,
+      "code": "f418fed3f05f4854a7bbccaad3104a1c",
+      "title": "Binance Now Supports RSA API Keys (2022-12-29)",
+      "type": 1,
+      "releaseDate": 1672304402163
+     },
+     {
+      "id": 97804,
+      "code": "0909cffc52794c5fb4ad81d38bf97503",
+      "title": "API Functionality Now Enabled for Binance Staking",
+      "type": 1,
+      "releaseDate": 1657879226914
+     },
+     {
+      "id": 95939,
+      "code": "2869ef5bfb81420691ebed1bcca272f7",
+      "title": "Binance Launches Fast API",
+      "type": 1,
+      "releaseDate": 1656036011698
+     },
+     {
+      "id": 93179,
+      "code": "8821f4e9cbf8452996f56f6d2f68b8a3",
+      "title": "Introducing Binance API Page",
+      "type": 1,
+      "releaseDate": 1653551702094
+     },
+     {
+      "id": 90251,
+      "code": "56b1440447ff4c678b93b081de8a6f34",
+      "title": "Binance Futures Launches Time-Weighted Average Price Trading Algorithm on API",
+      "type": 1,
+      "releaseDate": 1651125604354
+     },
+     {
+      "id": 89060,
+      "code": "788abaf16e6a48ca8842c8e154f5998d",
+      "title": "Binance Futures Launches Volume Participation Trading Algorithm on API",
+      "type": 1,
+      "releaseDate": 1649839542033
+     },
+     {
+      "id": 72615,
+      "code": "07993af2759c445899ca64e2428fcb3a",
+      "title": "Updates on SAPI Rules (2021-11-04)",
+      "type": 1,
+      "releaseDate": 1636005211799
+     },
+     {
+      "id": 71820,
+      "code": "ead60fd4395c4d69a124e786fed2c50b",
+      "title": "Updates on SAPI Transfer Types (2021-10-27)",
+      "type": 1,
+      "releaseDate": 1635327982955
+     }
+    ],
+    "catalogs": []
+   },
+   {
+    "catalogId": 128,
+    "parentCatalogId": null,
+    "icon": "https://public.bnbstatic.com/image/cms/content/body/202505/f3881542ca77a32715dca40926277add.png",
+    "catalogName": "Crypto Airdrop",
+    "description": null,
+    "catalogType": 1,
+    "total": 53,
+    "articles": [
+     {
+      "id": 249268,
+      "code": "2367baa4db2241f796eabd455c13ca0f",
+      "title": "Solayer (LAYER) Airdrop Continues: Fourth Binance HODLer Airdrops Announced – Earn LAYER With Retroactive BNB Simple Earn Subscriptions (2025-09-19)",
+      "type": 1,
+      "releaseDate": 1758254403368
+     },
+     {
+      "id": 248527,
+      "code": "68e23ead0784422489a53e96ddd4e038",
+      "title": "Introducing Avantis (AVNT) on Binance HODLer Airdrops! Earn AVNT With Retroactive BNB Simple Earn Subscriptions",
+      "type": 1,
+      "releaseDate": 1758015002559
+     },
+     {
+      "id": 245906,
+      "code": "75e8540f968948068a157fa665668b72",
+      "title": "MyShell (SHELL) Airdrop Continues: Second Binance HODLer Airdrops Announced – Earn SHELL With Retroactive BNB Simple Earn Subscriptions and Enjoy Up to 29.9% APR with SHELL Locked Products (2025-08-27)",
+      "type": 1,
+      "releaseDate": 1756276210587
+     },
+     {
+      "id": 245082,
+      "code": "d87096b85cc5423da72851bd742927bc",
+      "title": "Solayer (LAYER) Airdrop Continues: Third Binance HODLer Airdrops Announced – Earn LAYER With Retroactive BNB Simple Earn Subscriptions (2025-08-18)",
+      "type": 1,
+      "releaseDate": 1755507633818
+     },
+     {
+      "id": 238891,
+      "code": "4faf095125404d75b5a742e758a5df32",
+      "title": "Solayer (LAYER) Airdrop Continues: Second Binance HODLer Airdrops Announced – Earn LAYER With Retroactive BNB Simple Earn Subscriptions (2025-06-16)",
+      "type": 1,
+      "releaseDate": 1750055401345
+     },
+     {
+      "id": 236019,
+      "code": "808c283c23af4162af706c97fbc207a9",
+      "title": "Binance Will Support the Doodles (DOOD) Airdrop for MUBARAK, BROCCOLI714, TST, 1MBABYDOGE, and KOMA Holders",
+      "type": 1,
+      "releaseDate": 1746759601247
+     },
+     {
+      "id": 221366,
+      "code": "1be02bee40a74276993976861e488f55",
+      "title": "Binance Has Completed the Wise Monkey (MONKY) Airdrop Distribution to FLOKI (FLOKI) and ApeCoin (APE)",
+      "type": 1,
+      "releaseDate": 1734685202043
+     },
+     {
+      "id": 218791,
+      "code": "73c353a46eba4970a84f286761a9a1ba",
+      "title": "Binance Will Support the Wise Monkey (MONKY) Airdrop for FLOKI and APE Holders",
+      "type": 1,
+      "releaseDate": 1733122801641
+     },
+     {
+      "id": 216337,
+      "code": "8dbfafca2f954d87be383bbefc7405d8",
+      "title": "Binance Has Completed the Pepper (1000PEPPER) Airdrop Distribution to Chiliz (CHZ) Holders",
+      "type": 1,
+      "releaseDate": 1730455221411
+     },
+     {
+      "id": 215983,
+      "code": "91817e925ab24520aa27e7fb436a2034",
+      "title": "Update on Pepper (1000PEPPER) Airdrop for Chiliz (CHZ) Holders",
+      "type": 1,
+      "releaseDate": 1730253601740
+     },
+     {
+      "id": 192014,
+      "code": "2d199f82707b43eaa0ed2521755f7f25",
+      "title": "Binance Earn Will Support the Starknet (STRK) Distribution Plan for Binance ETH Staking Users",
+      "type": 1,
+      "releaseDate": 1708393208439
+     },
+     {
+      "id": 156203,
+      "code": "deb0ba55bb674b69a40204c911b0cdd4",
+      "title": "The APENFT (NFT) Airdrop Program Has Now Concluded",
+      "type": 1,
+      "releaseDate": 1680577209680
+     },
+     {
+      "id": 147742,
+      "code": "2d133c0fbf09408b88017b97fd7f8dcb",
+      "title": "Binance Completes 17th Round of APENFT (NFT) Airdrop Distribution to TRON (TRX), BitTorrent OLD (BTTOLD), BitTorrent (BTTC), JUST (JST), and WINkLink (WIN) Holders",
+      "type": 1,
+      "releaseDate": 1674717005080
+     },
+     {
+      "id": 146503,
+      "code": "540372a7215b438fbb1eab23e041ad1d",
+      "title": "Binance Completes the Flare (FLR) Airdrop Distribution to XRP (XRP) Holders",
+      "type": 1,
+      "releaseDate": 1673335204537
+     },
+     {
+      "id": 146239,
+      "code": "7e63fa3b01844256bc14e4c6f489b196",
+      "title": "Binance Completes 16th Round of APENFT (NFT) Airdrop Distribution to TRON (TRX), BitTorrent OLD (BTTOLD), BitTorrent (BTTC), JUST (JST), and WINkLink (WIN) Holders",
+      "type": 1,
+      "releaseDate": 1672887627477
+     },
+     {
+      "id": 145471,
+      "code": "6c9ca64a94064973a273328edc99019a",
+      "title": "Binance Completes Second Round of Terra (LUNA) Airdrop Distribution to Terra Classic (LUNC) and TerraClassicUSD (USTC) Holders",
+      "type": 1,
+      "releaseDate": 1671678019660
+     },
+     {
+      "id": 142704,
+      "code": "56a05e56e1f441d9b11865ca97fc62fd",
+      "title": "Binance Completes 15th Round of APENFT (NFT) Airdrop Distribution to TRON (TRX), BitTorrent OLD (BTTOLD), BitTorrent (BTTC), JUST (JST), and WINkLink (WIN) Holders",
+      "type": 1,
+      "releaseDate": 1669345503457
+     },
+     {
+      "id": 140963,
+      "code": "a8ba16c0d502446788da7aa19eb4c2da",
+      "title": "Binance Will Support the pNetwork (PNT) Recovery Plan to Airdrop BNB (BEP20) to pGALA (BEP20) Holders",
+      "type": 1,
+      "releaseDate": 1667883022959
+     },
+     {
+      "id": 123377,
+      "code": "a1f73dfec7854bf9a83c4a268dda305e",
+      "title": "Binance Completes 14th Round of APENFT (NFT) Airdrop Distribution to TRON (TRX), BitTorrent OLD (BTTOLD), BitTorrent (BTTC), JUST (JST), and WINkLink (WIN) Holders",
+      "type": 1,
+      "releaseDate": 1665457503105
+     },
+     {
+      "id": 101289,
+      "code": "14cf3c58a62e4dcc9400cc285a960555",
+      "title": "Binance Completes 13th Round of APENFT (NFT) Airdrop Distribution to TRON (TRX), BitTorrent OLD (BTTOLD), BitTorrent (BTTC), JUST (JST), and WINkLink (WIN) Holders",
+      "type": 1,
+      "releaseDate": 1661938203041
+     },
+     {
+      "id": 100824,
+      "code": "d4b2e1f7153c43db94d389715f055823",
+      "title": "Binance Completes the Eighth Round of BEL Airdrop Distribution",
+      "type": 1,
+      "releaseDate": 1661404201452
+     },
+     {
+      "id": 99362,
+      "code": "a09cf8d4c5a946d38ebd443c9e51ea22",
+      "title": "Binance Completes the Twelfth Round of APENFT (NFT) Airdrop Distribution to TRON (TRX), BitTorrent OLD (BTTOLD), BitTorrent (BTTC), JUST (JST), and WINkLink (WIN) Holders",
+      "type": 1,
+      "releaseDate": 1659931377403
+     },
+     {
+      "id": 98126,
+      "code": "661e62a9b62643189d354839c4bd40f8",
+      "title": "Binance Completes the Eleventh Round of APENFT (NFT) Airdrop Distribution to TRON (TRX), BitTorrent OLD (BTTOLD), BitTorrent (BTTC), JUST (JST), and WINkLink (WIN) Holders",
+      "type": 1,
+      "releaseDate": 1658304603875
+     },
+     {
+      "id": 97749,
+      "code": "4468892a6c494657b9f65bb9d546bd7b",
+      "title": "Binance Completes the Origin Dollar Governance (OGV) Airdrop Distribution to Origin Protocol (OGN) Holders",
+      "type": 1,
+      "releaseDate": 1657854012013
+     },
+     {
+      "id": 97258,
+      "code": "169cdbcb76ea4dd5a8e99e13e7ca157b",
+      "title": "Binance Completes the Seventh Round of BEL Airdrop Distribution",
+      "type": 1,
+      "releaseDate": 1657250403959
+     },
+     {
+      "id": 95177,
+      "code": "7f7464e238fa45409b454912e874cb5f",
+      "title": "Binance Will Support the Origin Dollar Governance (OGV) Airdrop for Origin Protocol (OGN) Holders",
+      "type": 1,
+      "releaseDate": 1655712001797
+     },
+     {
+      "id": 88821,
+      "code": "156ebfd592f24fa99ca943c0ef26f6d1",
+      "title": "Binance Completes the Tenth Round of APENFT (NFT) Airdrop Distribution to TRON (TRX), BitTorrent OLD (BTTOLD), BitTorrent (BTTC), JUST (JST), and WINkLink (WIN) Holders",
+      "type": 1,
+      "releaseDate": 1649732403548
+     },
+     {
+      "id": 86009,
+      "code": "46bb1871c9c04df08a41e0b52a994a16",
+      "title": "Binance Completes the Ninth Round of APENFT (NFT) Airdrop Distribution to TRON (TRX), BitTorrent OLD (BTTOLD), BitTorrent (BTTC), JUST (JST), and WINkLink (WIN) Holders",
+      "type": 1,
+      "releaseDate": 1647583306781
+     },
+     {
+      "id": 82587,
+      "code": "edfe4dfacbe842c4b2848d5e819b4d54",
+      "title": "Binance Completes the Sixth Round of BEL Airdrop Distribution",
+      "type": 1,
+      "releaseDate": 1644898648467
+     },
+     {
+      "id": 82374,
+      "code": "82811450f42d400cac1eea26241d86e3",
+      "title": "Binance Completes the Eighth Round of APENFT (NFT) Airdrop Distribution to TRON (TRX), BitTorrent (BTT), JUST (JST), and WINkLink (WIN) Holders",
+      "type": 1,
+      "releaseDate": 1644823633314
+     },
+     {
+      "id": 80021,
+      "code": "c36f27247325488c8cff3dd682a781f0",
+      "title": "Binance Completes the Seventh Round of APENFT (NFT) Airdrop Distribution to TRON (TRX), BitTorrent (BTT), JUST (JST), and WINkLink (WIN) Holders",
+      "type": 1,
+      "releaseDate": 1642389526814
+     },
+     {
+      "id": 77811,
+      "code": "4132bfe935cc4930b1a7c2e829492f36",
+      "title": "Binance Will Support the Pundi X PURSE (PURSE) Airdrop Program for Pundi X (PUNDIX) Holders",
+      "type": 1,
+      "releaseDate": 1640081462012
+     },
+     {
+      "id": 77789,
+      "code": "eec786aca16c494e88d7f7471bcdc7a8",
+      "title": "Binance Completes the Songbird (SGB) Airdrop Distribution to XRP (XRP) Holders",
+      "type": 1,
+      "releaseDate": 1640074300689
+     },
+     {
+      "id": 77769,
+      "code": "45605c2192e14056b4eea9fc2fbb7282",
+      "title": "Binance Will Support the Sologenic (SOLO) Airdrop Program for XRP (XRP) Holders",
+      "type": 1,
+      "releaseDate": 1640063924751
+     },
+     {
+      "id": 71856,
+      "code": "4acc20ea6da14660a61f84b862afc1ed",
+      "title": "Binance Will Support the Songbird (SGB) Airdrop Program for XRP (XRP) Holders",
+      "type": 1,
+      "releaseDate": 1635396923219
+     },
+     {
+      "id": 71689,
+      "code": "fff035997a684c67a72f661f4ffb82d0",
+      "title": "Important Updates to the APENFT (NFT) Airdrop Program",
+      "type": 1,
+      "releaseDate": 1635153432232
+     },
+     {
+      "id": 71655,
+      "code": "ccb567574cb14c528b3e5e8e69752c6a",
+      "title": "Binance Will Support the Boba Token (BOBA) Airdrop Program for OMG Network (OMG) Holders",
+      "type": 1,
+      "releaseDate": 1635147446214
+     },
+     {
+      "id": 70065,
+      "code": "eaa19c63a4de4e8fa324d43ed45d7e87",
+      "title": "Binance Completes the Fourth Round of APENFT (NFT) Airdrop Distribution  to TRON (TRX), BitTorrent (BTT), and JUST (JST) Holders",
+      "type": 1,
+      "releaseDate": 1634093619544
+     },
+     {
+      "id": 68693,
+      "code": "6ad1a1abb8104b9fa8400a30bed73525",
+      "title": "Binance Will Support the Second Round of Donnie Finance (DON) Airdrop Program for IOST (IOST) Holders",
+      "type": 1,
+      "releaseDate": 1632459761351
+     },
+     {
+      "id": 57222,
+      "code": "ba650472785243d0b997fe5aae4f5d4f",
+      "title": "Binance Will Support the APENFT (NFT) Airdrop Program for TRON (TRX), BitTorrent (BTT) and JUST (JST) Holders",
+      "type": 1,
+      "releaseDate": 1623156739892
+     },
+     {
+      "id": 56025,
+      "code": "df6c93454e9f4b48b3d0ed8d29c98969",
+      "title": "Venus Reward Token (VRT) Distribution Is Now Complete",
+      "type": 1,
+      "releaseDate": 1622172448632
+     },
+     {
+      "id": 55053,
+      "code": "7e9d5fa946fd4a889deb45c63a76e304",
+      "title": "Binance Will Support the Venus Reward Token (VRT) Airdrop Program for Venus (XVS) Holders",
+      "type": 1,
+      "releaseDate": 1620995661454
+     },
+     {
+      "id": 51683,
+      "code": "61c5a8c3063143e89727f0343c2cf80b",
+      "title": "Binance Will Support the Mettalex (MTLX) Airdrop Program for Fetch.ai (FET) Holders",
+      "type": 1,
+      "releaseDate": 1617966322381
+     },
+     {
+      "id": 49496,
+      "code": "329acb863f8749f98de6d82dbfb7ed6d",
+      "title": "Snapshot Taken for Symbol (XYM) Airdrop Program for NEM (XEM) Holders",
+      "type": 1,
+      "releaseDate": 1615653774187
+     },
+     {
+      "id": 48726,
+      "code": "2a332c43213441568920157a700ed266",
+      "title": "Snapshot Schedule Update to the Symbol (XYM) Airdrop Program for NEM (XEM) Holders",
+      "type": 1,
+      "releaseDate": 1614860172860
+     },
+     {
+      "id": 46476,
+      "code": "1c5f143554b0479ea0d349122b175b81",
+      "title": "Binance Will Support the Donnie Finance (DON) Airdrop Program for IOST (IOST) Holders",
+      "type": 1,
+      "releaseDate": 1614152559682
+     },
+     {
+      "id": 46254,
+      "code": "a976b8105e0c48179b29c1757f9a623f",
+      "title": "Binance Will Support the SelfKey (KEY) & KeyFi (KEYFI) Airdrop Program for SelfKey (KEY) Holders",
+      "type": 1,
+      "releaseDate": 1613801470361
+     },
+     {
+      "id": 45733,
+      "code": "9ba712cc2d2043bbb28e47e590706c02",
+      "title": "Binance Will Support the QiSwap (QI) Airdrop Program for Qtum (QTUM) Holders",
+      "type": 1,
+      "releaseDate": 1612944649735
+     },
+     {
+      "id": 45498,
+      "code": "f0b8996fcc834c5086922afe20125179",
+      "title": "Binance Will Support the Neutrino Token (NSBT) Airdrop Program for Waves (WAVES) Holders",
+      "type": 1,
+      "releaseDate": 1612511096058
+     },
+     {
+      "id": 45244,
+      "code": "48ce36cc2848457b906db273354dca67",
+      "title": "Binance Completes the Second Round of BEL Airdrop Distribution",
+      "type": 1,
+      "releaseDate": 1612260881963
+     }
+    ],
+    "catalogs": []
+   }
+  ]
+ },
+ "success": true
+}
