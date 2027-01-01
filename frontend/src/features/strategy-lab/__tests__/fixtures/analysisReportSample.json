@@ -1,0 +1,2148 @@
+{
+ "status": "ok",
+ "report": {
+  "tldr": "NEAR hiện chưa có điểm vào đẹp: giá 5.231 đang nằm giữa vùng, cách kháng cự 1 (5.37) khoảng 2.66 % và cách hỗ trợ 1 (5.066) khoảng 3.15 %, nên tỷ lệ lợi nhuận/rủi ro tại chỗ rất kém. Động lực 1h/4h/1d đều tăng (T41 = 3, T42 = 0) nhưng MACD histogram 1d vẫn âm (T33) và OI tăng 17.39 % trong 24h (T60) cho thấy đòn bẩy đang vào nhanh, dễ có cú rũ bỏ trước khi đi tiếp. Chỉ nên hành động khi có nến 4h đóng trên 5.37 (kịch bản bull) hoặc dưới 5.066 (kịch bản bear).",
+  "sections": [
+   {
+    "title": "Bối cảnh thị trường",
+    "bullets": [
+     {
+      "text": "Độ rộng thị trường tích cực: 63.2 % cặp USDT tăng trong 24h, 105 cặp tăng hơn 5 % so với 98 cặp giảm hơn 5 %, cho thấy dòng tiền phân tán nhưng nghiêng về phía mua.",
+      "fact_ids": [
+       "M01",
+       "M02",
+       "M03"
+      ]
+     },
+     {
+      "text": "Tổng vốn hóa crypto giảm -2.58 % trong 24h trong khi BTC dominance ở 59.62 %, nghĩa là altcoin không được hưởng lợi rõ ràng từ dòng tiền lớn; NEAR tăng 7.24 % (T43) là điểm sáng tương đối nhưng đang bơi ngược dòng chung.",
+      "fact_ids": [
+       "M32",
+       "M31",
+       "T43"
+      ]
+     },
+     {
+      "text": "Sector Layer 1 / L2 tăng trung bình 3.58 % và AI & Data tăng 4.5 %, cao hơn DeFi 2.78 % và Meme 2.74 %, cho thấy nhóm hạ tầng đang dẫn dắt — đây là bối cảnh hỗ trợ NEAR về mặt câu chuyện dòng tiền.",
+      "fact_ids": [
+       "M27",
+       "M26",
+       "M28",
+       "M29"
+      ]
+     },
+     {
+      "text": "Fear & Greed ở 64 (tham lam) và thanh khoản USDT 24h đạt 6293649157.0 USD, đủ dày để vào lệnh NEAR mà không trượt giá lớn, nhưng mức tham lam này cũng cảnh báo rủi ro điều chỉnh.",
+      "fact_ids": [
+       "M05",
+       "M04"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Kỹ thuật đa khung thời gian",
+    "bullets": [
+     {
+      "text": "Giá 5.231 nằm trên EMA20 1h (5.058) và EMA20 4h (4.9689), đồng thời trên EMA20 1d (4.6494) và EMA50 1d (3.7338) — cấu trúc tăng giá còn nguyên vẹn trên mọi khung.",
+      "fact_ids": [
+       "T11",
+       "T14",
+       "T24",
+       "T34",
+       "T35"
+      ]
+     },
+     {
+      "text": "Xung đột cần chú ý: RSI 1h đã lên 66.36 (gần vùng quá mua) trong khi MACD histogram 1d vẫn âm -0.087865, tức đà tăng ngắn hạn đang nhanh hơn xác nhận của khung ngày.",
+      "fact_ids": [
+       "T12",
+       "T33"
+      ]
+     },
+     {
+      "text": "ADX 1d ở 52.47 xác nhận xu hướng lớn rất mạnh, nhưng ADX 4h chỉ 16.58 (yếu) và Bollinger width 4h tới 21.97 % — biến động rộng nhưng không có xu hướng rõ trên 4h, dễ tạo nhiễu giả.",
+      "fact_ids": [
+       "T38",
+       "T28",
+       "T26"
+      ]
+     },
+     {
+      "text": "Hiệu suất di chuyển 4h (ER 0.494) tốt hơn hẳn 15m (ER 0.053) và 1d (ER 0.032), cho thấy khung 4h là khung ra quyết định hợp lý nhất hiện tại.",
+      "fact_ids": [
+       "T29",
+       "T09",
+       "T39"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Phái sinh và định vị dòng tiền",
+    "bullets": [
+     {
+      "text": "Open interest tăng 17.39 % trong 24h và 19.72 % trong 7 ngày, lên 288842286.0 USD — đòn bẩy đang vào rất nhanh cùng lúc giá tăng 7.24 %, dấu hiệu của dòng tiền đầu cơ mới.",
+      "fact_ids": [
+       "T60",
+       "T61",
+       "T59",
+       "T43"
+      ]
+     },
+     {
+      "text": "Funding hiện tại 0.01 % cao hơn mức trung bình 7 ngày 0.0063 %, nghĩa là phe long đang phải trả phí nhiều hơn bình thường — thị trường đã nghiêng về long.",
+      "fact_ids": [
+       "T56",
+       "T57"
+      ]
+     },
+     {
+      "text": "Tỷ lệ long của top trader 69.2 % cao hơn hẳn tỷ lệ long toàn tài khoản 54.6 %, cho thấy nhóm chuyên nghiệp đặt cược tăng mạnh hơn đám đông — đây là lý do thành phần positioning đạt 1.0.",
+      "fact_ids": [
+       "T62",
+       "T63"
+      ]
+     },
+     {
+      "text": "Basis âm -0.0363 % (mark thấp hơn index) cho thấy hợp đồng tương lai chưa bị đẩy lên quá cao so với giá gốc, giảm bớt rủi ro squeeze ngược.",
+      "fact_ids": [
+       "T58"
+      ]
+     },
+     {
+      "text": "Bối cảnh BTC: funding -0.0029 % (âm) và basis -0.052 %, tức thị trường phái sinh BTC đang nghiêng về short, trong khi NEAR funding dương — dòng tiền đầu cơ đang tập trung vào altcoin hơn là BTC.",
+      "fact_ids": [
+       "M55",
+       "M57",
+       "T56"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Mức giá, kịch bản và thống kê quá khứ",
+    "bullets": [
+     {
+      "text": "Vị trí hiện tại rất xấu cho điểm vào: cách kháng cự 1 (5.37) chỉ 2.66 % nhưng cách hỗ trợ 1 (5.066) tới 3.15 %, khiến tỷ lệ lợi nhuận/rủi ro tại chỗ không hấp dẫn.",
+      "fact_ids": [
+       "T48",
+       "T49",
+       "T44",
+       "T45"
+      ]
+     },
+     {
+      "text": "Kịch bản bull chỉ kích hoạt khi nến 4h đóng trên 5.37, vào vùng 5.37–5.4296, dừng lỗ 5.1315, mục tiêu 5.499 / 5.6687 / 5.7874 — nhưng R:R cho TP1 chỉ 0.37, nên TP1 không đáng để chốt sớm.",
+      "fact_ids": [
+       "T48",
+       "T50",
+       "T64",
+       "T27"
+      ]
+     },
+     {
+      "text": "Kịch bản bear kích hoạt khi nến 4h đóng dưới 5.066, vào vùng 5.0064–5.066, dừng lỗ 5.3045, mục tiêu 4.594 / 4.4101 / 4.0524 — R:R tốt hơn nhiều (1.65 đến 3.67), cho thấy phần thưởng nghiêng về phía bán nếu hỗ trợ vỡ.",
+      "fact_ids": [
+       "T44",
+       "T46",
+       "T66",
+       "T27"
+      ]
+     },
+     {
+      "text": "Cụm thanh lý mạnh nhất phía trên ở 5.6687 (cách 8.39 %) và phía dưới ở 4.594 (cách -12.16 %), nghĩa là giá còn khoảng trống lớn trước khi chạm vùng thanh lý — chưa có áp lực squeeze cấp thiết.",
+      "fact_ids": [
+       "T64",
+       "T65",
+       "T66",
+       "T67"
+      ]
+     },
+     {
+      "text": "Rủi ro đuôi trong quá khứ rất lớn: trường hợp xấu nhất sau 1 ngày -10.15 %, sau 7 ngày -24.76 %, trong khi trường hợp tốt nhất sau 7 ngày +72.99 % — biên độ cực rộng, đòi hỏi sizing nhỏ.",
+      "fact_ids": [
+       "T75",
+       "T85",
+       "T86"
+      ]
+     }
+    ]
+   }
+  ],
+  "bull_case": [
+   {
+    "text": "3/4 khung thời gian tăng và 0 khung giảm, giá trên mọi EMA chủ chốt (EMA20 1h 5.058, EMA20 4h 4.9689, EMA20 1d 4.6494), cấu trúc tăng còn nguyên.",
+    "fact_ids": [
+     "T41",
+     "T42",
+     "T14",
+     "T24",
+     "T34"
+    ]
+   },
+   {
+    "text": "Top trader giữ 69.2 % long trong khi đám đông chỉ 54.6 % long, và basis âm -0.0363 % cho thấy futures chưa bị đẩy lên quá cao.",
+    "fact_ids": [
+     "T62",
+     "T63",
+     "T58"
+    ]
+   },
+   {
+    "text": "Sector Layer 1 / L2 tăng 3.58 % và AI & Data tăng 4.5 %, dòng tiền chủ đề đang ủng hộ NEAR.",
+    "fact_ids": [
+     "M27",
+     "M26"
+    ]
+   }
+  ],
+  "bear_case": [
+   {
+    "text": "Giá chỉ cách kháng cự 1 (5.37) 2.66 % nhưng cách hỗ trợ 1 (5.066) 3.15 %, R:R tại chỗ nghiêng về phía giảm; kịch bản bear có R:R 1.65 đến 3.67 so với bull chỉ 0.37 đến 1.44.",
+    "fact_ids": [
+     "T49",
+     "T45",
+     "T48",
+     "T44"
+    ]
+   },
+   {
+    "text": "OI tăng 17.39 % trong 24h và funding hiện tại 0.01 % cao hơn trung bình 7 ngày 0.0063 %, đòn bẩy long dày lên tạo rủi ro long squeeze.",
+    "fact_ids": [
+     "T60",
+     "T56",
+     "T57"
+    ]
+   },
+   {
+    "text": "MACD histogram 1d vẫn âm -0.087865 và tổng vốn hóa crypto giảm -2.58 % trong 24h, xung lực vĩ mô chưa xác nhận.",
+    "fact_ids": [
+     "T33",
+     "M32"
+    ]
+   },
+   {
+    "text": "Thống kê quá khứ sau 7 ngày có trung vị -4.59 % và chỉ 39.1 % dương (dữ liệu lịch sử, không phải dự báo), cảnh báo tín hiệu này từng suy yếu sau một tuần.",
+    "fact_ids": [
+     "T82",
+     "T84"
+    ]
+   }
+  ],
+  "watch_next": [
+   {
+    "text": "Nến 4h đóng trên 5.37 sẽ xác nhận kịch bản bull với vùng vào 5.37–5.4296 và dừng lỗ 5.1315.",
+    "fact_ids": [
+     "T48",
+     "T27"
+    ]
+   },
+   {
+    "text": "Nến 4h đóng dưới 5.066 sẽ xác nhận kịch bản bear với vùng vào 5.0064–5.066 và dừng lỗ 5.3045.",
+    "fact_ids": [
+     "T44",
+     "T46"
+    ]
+   },
+   {
+    "text": "Theo dõi OI 24h: nếu OI tiếp tục tăng mạnh trong khi giá đi ngang hoặc giảm, rủi ro long squeeze tăng lên đáng kể.",
+    "fact_ids": [
+     "T60",
+     "T59"
+    ]
+   },
+   {
+    "text": "Ba sự kiện CPI lõi và CPI Mỹ dự kiến 2026-10-14T12:30:00.000Z có thể gây biến động mạnh trên toàn thị trường, cần giảm sizing trước thời điểm này.",
+    "fact_ids": [
+     "T68",
+     "T69",
+     "T70"
+    ]
+   }
+  ],
+  "risk_notes": [
+   {
+    "text": "ADX 4h chỉ 16.58 và Bollinger width 4h 21.97 % cho thấy khung 4h đang nhiễu, dễ tạo tín hiệu giả quanh 5.066 và 5.37.",
+    "fact_ids": [
+     "T28",
+     "T26"
+    ]
+   },
+   {
+    "text": "Biến động 1d rất lớn: ATR 1d 0.529911 và Bollinger width 1d 27.3 %, nghĩa là dừng lỗ quá gần sẽ bị quét dễ dàng.",
+    "fact_ids": [
+     "T37",
+     "T36"
+    ]
+   },
+   {
+    "text": "Thống kê quá khứ cho thấy trường hợp xấu nhất -24.76 % trong 7 ngày (dữ liệu lịch sử, không phải dự báo); với đòn bẩy cao, một cú giảm như vậy có thể xóa tài khoản — sizing nhỏ và dừng lỗ kỷ luật là bắt buộc.",
+    "fact_ids": [
+     "T85"
+    ]
+   },
+   {
+    "text": "Dữ liệu cụm thanh lý bậc 2 bị thiếu (liq.above.2, liq.below.2), nên bản đồ thanh lý chỉ có một mức mỗi bên — độ chính xác của vùng squeeze thấp hơn bình thường.",
+    "fact_ids": [
+     "T64",
+     "T66"
+    ]
+   }
+  ]
+ },
+ "fact_sheet": {
+  "market": {
+   "symbol": null,
+   "generated_at": "2026-10-10T11:01:58+00:00",
+   "facts": [
+    {
+     "id": "M01",
+     "key": "market.breadth.gainers_pct",
+     "label": "Share of USDT pairs up 24h",
+     "value": 63.2,
+     "unit": "%",
+     "source": "Binance spot 24h tickers",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M02",
+     "key": "market.breadth.surge_count",
+     "label": "Pairs up more than 5%",
+     "value": 105,
+     "unit": null,
+     "source": "Binance spot 24h tickers",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M03",
+     "key": "market.breadth.dump_count",
+     "label": "Pairs down more than 5%",
+     "value": 98,
+     "unit": null,
+     "source": "Binance spot 24h tickers",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M04",
+     "key": "market.volume_24h_usd",
+     "label": "Total USDT-pair volume 24h",
+     "value": 6293649157.0,
+     "unit": "USD",
+     "source": "Binance spot 24h tickers",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M05",
+     "key": "market.fear_greed",
+     "label": "Fear & Greed index",
+     "value": 64,
+     "unit": null,
+     "source": "alternative.me",
+     "as_of": "2026-10-10T11:01:58+00:00",
+     "classification": "Greed"
+    },
+    {
+     "id": "M06",
+     "key": "market.top_gainer.1",
+     "label": "Top gainer 1",
+     "value": "CREAMUSDT",
+     "unit": null,
+     "source": "Binance spot 24h tickers",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M07",
+     "key": "market.top_gainer.1.change_pct",
+     "label": "Top gainer 1 change 24h",
+     "value": 65.354,
+     "unit": "%",
+     "source": "Binance spot 24h tickers",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M08",
+     "key": "market.top_gainer.2",
+     "label": "Top gainer 2",
+     "value": "PNTUSDT",
+     "unit": null,
+     "source": "Binance spot 24h tickers",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M09",
+     "key": "market.top_gainer.2.change_pct",
+     "label": "Top gainer 2 change 24h",
+     "value": 45.228,
+     "unit": "%",
+     "source": "Binance spot 24h tickers",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M10",
+     "key": "market.top_gainer.3",
+     "label": "Top gainer 3",
+     "value": "MAGICUSDT",
+     "unit": null,
+     "source": "Binance spot 24h tickers",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M11",
+     "key": "market.top_gainer.3.change_pct",
+     "label": "Top gainer 3 change 24h",
+     "value": 44.686,
+     "unit": "%",
+     "source": "Binance spot 24h tickers",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M12",
+     "key": "market.top_gainer.4",
+     "label": "Top gainer 4",
+     "value": "ERAUSDT",
+     "unit": null,
+     "source": "Binance spot 24h tickers",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M13",
+     "key": "market.top_gainer.4.change_pct",
+     "label": "Top gainer 4 change 24h",
+     "value": 34.522,
+     "unit": "%",
+     "source": "Binance spot 24h tickers",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M14",
+     "key": "market.top_gainer.5",
+     "label": "Top gainer 5",
+     "value": "LUMIAUSDT",
+     "unit": null,
+     "source": "Binance spot 24h tickers",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M15",
+     "key": "market.top_gainer.5.change_pct",
+     "label": "Top gainer 5 change 24h",
+     "value": 34.363,
+     "unit": "%",
+     "source": "Binance spot 24h tickers",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M16",
+     "key": "market.top_loser.1",
+     "label": "Top loser 1",
+     "value": "NFPUSDT",
+     "unit": null,
+     "source": "Binance spot 24h tickers",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M17",
+     "key": "market.top_loser.1.change_pct",
+     "label": "Top loser 1 change 24h",
+     "value": -65.849,
+     "unit": "%",
+     "source": "Binance spot 24h tickers",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M18",
+     "key": "market.top_loser.2",
+     "label": "Top loser 2",
+     "value": "BETAUSDT",
+     "unit": null,
+     "source": "Binance spot 24h tickers",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M19",
+     "key": "market.top_loser.2.change_pct",
+     "label": "Top loser 2 change 24h",
+     "value": -64.0,
+     "unit": "%",
+     "source": "Binance spot 24h tickers",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M20",
+     "key": "market.top_loser.3",
+     "label": "Top loser 3",
+     "value": "VIBUSDT",
+     "unit": null,
+     "source": "Binance spot 24h tickers",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M21",
+     "key": "market.top_loser.3.change_pct",
+     "label": "Top loser 3 change 24h",
+     "value": -63.262,
+     "unit": "%",
+     "source": "Binance spot 24h tickers",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M22",
+     "key": "market.top_loser.4",
+     "label": "Top loser 4",
+     "value": "PYRUSDT",
+     "unit": null,
+     "source": "Binance spot 24h tickers",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M23",
+     "key": "market.top_loser.4.change_pct",
+     "label": "Top loser 4 change 24h",
+     "value": -57.143,
+     "unit": "%",
+     "source": "Binance spot 24h tickers",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M24",
+     "key": "market.top_loser.5",
+     "label": "Top loser 5",
+     "value": "WTCUSDT",
+     "unit": null,
+     "source": "Binance spot 24h tickers",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M25",
+     "key": "market.top_loser.5.change_pct",
+     "label": "Top loser 5 change 24h",
+     "value": -56.54,
+     "unit": "%",
+     "source": "Binance spot 24h tickers",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M26",
+     "key": "market.sector.ai___data.change_pct",
+     "label": "Sector AI & Data average change 24h",
+     "value": 4.5,
+     "unit": "%",
+     "source": "Binance spot 24h tickers",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M27",
+     "key": "market.sector.layer_1___l2.change_pct",
+     "label": "Sector Layer 1 / L2 average change 24h",
+     "value": 3.58,
+     "unit": "%",
+     "source": "Binance spot 24h tickers",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M28",
+     "key": "market.sector.defi.change_pct",
+     "label": "Sector DeFi average change 24h",
+     "value": 2.78,
+     "unit": "%",
+     "source": "Binance spot 24h tickers",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M29",
+     "key": "market.sector.meme.change_pct",
+     "label": "Sector Meme average change 24h",
+     "value": 2.74,
+     "unit": "%",
+     "source": "Binance spot 24h tickers",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M30",
+     "key": "market.sector.rwa___infra.change_pct",
+     "label": "Sector RWA & Infra average change 24h",
+     "value": 0.79,
+     "unit": "%",
+     "source": "Binance spot 24h tickers",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M31",
+     "key": "market.btc_dominance_pct",
+     "label": "BTC dominance",
+     "value": 59.62,
+     "unit": "%",
+     "source": "CoinGecko global",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M32",
+     "key": "market.total_mcap_change_24h_pct",
+     "label": "Total crypto market cap change 24h",
+     "value": -2.58,
+     "unit": "%",
+     "source": "CoinGecko global",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M33",
+     "key": "btc.tf.4h.close",
+     "label": "Close 4h",
+     "value": 82857.58,
+     "unit": null,
+     "source": "Binance klines 4h",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M34",
+     "key": "btc.tf.4h.rsi",
+     "label": "RSI(14) 4h",
+     "value": 45.51,
+     "unit": null,
+     "source": "Binance klines 4h",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M35",
+     "key": "btc.tf.4h.macd_hist",
+     "label": "MACD histogram 4h",
+     "value": 110.290514,
+     "unit": null,
+     "source": "Binance klines 4h",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M36",
+     "key": "btc.tf.4h.ema20",
+     "label": "EMA20 4h",
+     "value": 83038.42,
+     "unit": null,
+     "source": "Binance klines 4h",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M37",
+     "key": "btc.tf.4h.ema50",
+     "label": "EMA50 4h",
+     "value": 83704.79,
+     "unit": null,
+     "source": "Binance klines 4h",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M38",
+     "key": "btc.tf.4h.bb_width_pct",
+     "label": "Bollinger width 4h",
+     "value": 3.38,
+     "unit": "%",
+     "source": "Binance klines 4h",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M39",
+     "key": "btc.tf.4h.atr",
+     "label": "ATR(14) 4h",
+     "value": 703.41,
+     "unit": null,
+     "source": "Binance klines 4h",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M40",
+     "key": "btc.tf.4h.adx",
+     "label": "ADX(14) 4h",
+     "value": 29.99,
+     "unit": null,
+     "source": "Binance klines 4h",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M41",
+     "key": "btc.tf.4h.er",
+     "label": "Efficiency ratio(10) 4h",
+     "value": 0.358,
+     "unit": null,
+     "source": "Binance klines 4h",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M42",
+     "key": "btc.tf.4h.regime",
+     "label": "Regime 4h",
+     "value": "trending_down",
+     "unit": null,
+     "source": "Binance klines 4h",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M43",
+     "key": "btc.tf.1d.close",
+     "label": "Close 1d",
+     "value": 82857.58,
+     "unit": null,
+     "source": "Binance klines 1d",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M44",
+     "key": "btc.tf.1d.rsi",
+     "label": "RSI(14) 1d",
+     "value": 51.23,
+     "unit": null,
+     "source": "Binance klines 1d",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M45",
+     "key": "btc.tf.1d.macd_hist",
+     "label": "MACD histogram 1d",
+     "value": -576.227634,
+     "unit": null,
+     "source": "Binance klines 1d",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M46",
+     "key": "btc.tf.1d.ema20",
+     "label": "EMA20 1d",
+     "value": 83234.22,
+     "unit": null,
+     "source": "Binance klines 1d",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M47",
+     "key": "btc.tf.1d.ema50",
+     "label": "EMA50 1d",
+     "value": 79895.46,
+     "unit": null,
+     "source": "Binance klines 1d",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M48",
+     "key": "btc.tf.1d.bb_width_pct",
+     "label": "Bollinger width 1d",
+     "value": 5.99,
+     "unit": "%",
+     "source": "Binance klines 1d",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M49",
+     "key": "btc.tf.1d.atr",
+     "label": "ATR(14) 1d",
+     "value": 2100.55,
+     "unit": null,
+     "source": "Binance klines 1d",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M50",
+     "key": "btc.tf.1d.adx",
+     "label": "ADX(14) 1d",
+     "value": 35.36,
+     "unit": null,
+     "source": "Binance klines 1d",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M51",
+     "key": "btc.tf.1d.er",
+     "label": "Efficiency ratio(10) 1d",
+     "value": 0.081,
+     "unit": null,
+     "source": "Binance klines 1d",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M52",
+     "key": "btc.tf.1d.regime",
+     "label": "Regime 1d",
+     "value": "trending_up",
+     "unit": null,
+     "source": "Binance klines 1d",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M53",
+     "key": "btc.confluence.bull_count",
+     "label": "Timeframes trending up",
+     "value": 1,
+     "unit": null,
+     "source": "Derived from regimes 4h,1d",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M54",
+     "key": "btc.confluence.bear_count",
+     "label": "Timeframes trending down",
+     "value": 1,
+     "unit": null,
+     "source": "Derived from regimes 4h,1d",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M55",
+     "key": "btc.deriv.funding_now_pct",
+     "label": "Funding rate (current)",
+     "value": -0.0029,
+     "unit": "%",
+     "source": "Binance USD-M Futures",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M56",
+     "key": "btc.deriv.funding_avg7d_pct",
+     "label": "Funding rate 7-day mean",
+     "value": 0.0014,
+     "unit": "%",
+     "source": "Binance USD-M Futures",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M57",
+     "key": "btc.deriv.basis_pct",
+     "label": "Mark vs index basis",
+     "value": -0.052,
+     "unit": "%",
+     "source": "Binance USD-M Futures",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M58",
+     "key": "btc.deriv.oi_now_usd",
+     "label": "Open interest (USD)",
+     "value": 7687906747.0,
+     "unit": "USD",
+     "source": "Binance USD-M Futures",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M59",
+     "key": "btc.deriv.oi_change_24h_pct",
+     "label": "Open interest change 24h",
+     "value": 0.32,
+     "unit": "%",
+     "source": "Binance USD-M Futures",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M60",
+     "key": "btc.deriv.oi_change_7d_pct",
+     "label": "Open interest change 7d",
+     "value": -6.9,
+     "unit": "%",
+     "source": "Binance USD-M Futures",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M61",
+     "key": "btc.deriv.top_trader_long_ratio",
+     "label": "Top-trader long share",
+     "value": 60.9,
+     "unit": "%",
+     "source": "Binance USD-M Futures",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M62",
+     "key": "btc.deriv.global_long_ratio",
+     "label": "All-account long share",
+     "value": 60.4,
+     "unit": "%",
+     "source": "Binance USD-M Futures",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M63",
+     "key": "eth.tf.4h.close",
+     "label": "Close 4h",
+     "value": 2495.82,
+     "unit": null,
+     "source": "Binance klines 4h",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M64",
+     "key": "eth.tf.4h.rsi",
+     "label": "RSI(14) 4h",
+     "value": 35.55,
+     "unit": null,
+     "source": "Binance klines 4h",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M65",
+     "key": "eth.tf.4h.macd_hist",
+     "label": "MACD histogram 4h",
+     "value": 4.218945,
+     "unit": null,
+     "source": "Binance klines 4h",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M66",
+     "key": "eth.tf.4h.ema20",
+     "label": "EMA20 4h",
+     "value": 2529.28,
+     "unit": null,
+     "source": "Binance klines 4h",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M67",
+     "key": "eth.tf.4h.ema50",
+     "label": "EMA50 4h",
+     "value": 2593.24,
+     "unit": null,
+     "source": "Binance klines 4h",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M68",
+     "key": "eth.tf.4h.bb_width_pct",
+     "label": "Bollinger width 4h",
+     "value": 7.5,
+     "unit": "%",
+     "source": "Binance klines 4h",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M69",
+     "key": "eth.tf.4h.atr",
+     "label": "ATR(14) 4h",
+     "value": 28.14,
+     "unit": null,
+     "source": "Binance klines 4h",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M70",
+     "key": "eth.tf.4h.adx",
+     "label": "ADX(14) 4h",
+     "value": 45.13,
+     "unit": null,
+     "source": "Binance klines 4h",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M71",
+     "key": "eth.tf.4h.er",
+     "label": "Efficiency ratio(10) 4h",
+     "value": 0.349,
+     "unit": null,
+     "source": "Binance klines 4h",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M72",
+     "key": "eth.tf.4h.regime",
+     "label": "Regime 4h",
+     "value": "trending_down",
+     "unit": null,
+     "source": "Binance klines 4h",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M73",
+     "key": "eth.tf.1d.close",
+     "label": "Close 1d",
+     "value": 2495.82,
+     "unit": null,
+     "source": "Binance klines 1d",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M74",
+     "key": "eth.tf.1d.rsi",
+     "label": "RSI(14) 1d",
+     "value": 39.96,
+     "unit": null,
+     "source": "Binance klines 1d",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M75",
+     "key": "eth.tf.1d.macd_hist",
+     "label": "MACD histogram 1d",
+     "value": -37.163566,
+     "unit": null,
+     "source": "Binance klines 1d",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M76",
+     "key": "eth.tf.1d.ema20",
+     "label": "EMA20 1d",
+     "value": 2606.36,
+     "unit": null,
+     "source": "Binance klines 1d",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M77",
+     "key": "eth.tf.1d.ema50",
+     "label": "EMA50 1d",
+     "value": 2501.79,
+     "unit": null,
+     "source": "Binance klines 1d",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M78",
+     "key": "eth.tf.1d.bb_width_pct",
+     "label": "Bollinger width 1d",
+     "value": 12.48,
+     "unit": "%",
+     "source": "Binance klines 1d",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M79",
+     "key": "eth.tf.1d.atr",
+     "label": "ATR(14) 1d",
+     "value": 84.75,
+     "unit": null,
+     "source": "Binance klines 1d",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M80",
+     "key": "eth.tf.1d.adx",
+     "label": "ADX(14) 1d",
+     "value": 33.91,
+     "unit": null,
+     "source": "Binance klines 1d",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M81",
+     "key": "eth.tf.1d.er",
+     "label": "Efficiency ratio(10) 1d",
+     "value": 0.488,
+     "unit": null,
+     "source": "Binance klines 1d",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M82",
+     "key": "eth.tf.1d.regime",
+     "label": "Regime 1d",
+     "value": "trending_up",
+     "unit": null,
+     "source": "Binance klines 1d",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M83",
+     "key": "eth.confluence.bull_count",
+     "label": "Timeframes trending up",
+     "value": 1,
+     "unit": null,
+     "source": "Derived from regimes 4h,1d",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M84",
+     "key": "eth.confluence.bear_count",
+     "label": "Timeframes trending down",
+     "value": 1,
+     "unit": null,
+     "source": "Derived from regimes 4h,1d",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M85",
+     "key": "eth.deriv.funding_now_pct",
+     "label": "Funding rate (current)",
+     "value": 0.0021,
+     "unit": "%",
+     "source": "Binance USD-M Futures",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M86",
+     "key": "eth.deriv.funding_avg7d_pct",
+     "label": "Funding rate 7-day mean",
+     "value": 0.0022,
+     "unit": "%",
+     "source": "Binance USD-M Futures",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M87",
+     "key": "eth.deriv.basis_pct",
+     "label": "Mark vs index basis",
+     "value": -0.05,
+     "unit": "%",
+     "source": "Binance USD-M Futures",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M88",
+     "key": "eth.deriv.oi_now_usd",
+     "label": "Open interest (USD)",
+     "value": 5864793597.0,
+     "unit": "USD",
+     "source": "Binance USD-M Futures",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M89",
+     "key": "eth.deriv.oi_change_24h_pct",
+     "label": "Open interest change 24h",
+     "value": 0.57,
+     "unit": "%",
+     "source": "Binance USD-M Futures",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M90",
+     "key": "eth.deriv.oi_change_7d_pct",
+     "label": "Open interest change 7d",
+     "value": -6.08,
+     "unit": "%",
+     "source": "Binance USD-M Futures",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M91",
+     "key": "eth.deriv.top_trader_long_ratio",
+     "label": "Top-trader long share",
+     "value": 62.9,
+     "unit": "%",
+     "source": "Binance USD-M Futures",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M92",
+     "key": "eth.deriv.global_long_ratio",
+     "label": "All-account long share",
+     "value": 75.2,
+     "unit": "%",
+     "source": "Binance USD-M Futures",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "M93",
+     "key": "event.macro.1",
+     "label": "CPI lõi Mỹ (so với tháng trước)",
+     "value": "Core Inflation Rate MoM",
+     "unit": null,
+     "source": "Macro calendar (synced)",
+     "as_of": "2026-10-10T11:01:58+00:00",
+     "scheduled_at": "2026-10-14T12:30:00.000Z",
+     "impact_level": "high",
+     "consensus": 0.2,
+     "previous": 0.3
+    },
+    {
+     "id": "M94",
+     "key": "event.macro.2",
+     "label": "CPI lõi Mỹ (so với cùng kỳ)",
+     "value": "Core Inflation Rate YoY",
+     "unit": null,
+     "source": "Macro calendar (synced)",
+     "as_of": "2026-10-10T11:01:58+00:00",
+     "scheduled_at": "2026-10-14T12:30:00.000Z",
+     "impact_level": "high",
+     "consensus": 2.5,
+     "previous": 2.4
+    },
+    {
+     "id": "M95",
+     "key": "event.macro.3",
+     "label": "Lạm phát CPI Mỹ (so với cùng kỳ)",
+     "value": "Inflation Rate YoY",
+     "unit": null,
+     "source": "Macro calendar (synced)",
+     "as_of": "2026-10-10T11:01:58+00:00",
+     "scheduled_at": "2026-10-14T12:30:00.000Z",
+     "impact_level": "high",
+     "consensus": 3.6,
+     "previous": 3.4
+    }
+   ],
+   "missing": []
+  },
+  "token": {
+   "symbol": "NEARUSDT",
+   "generated_at": "2026-10-10T11:01:58+00:00",
+   "facts": [
+    {
+     "id": "T01",
+     "key": "tf.15m.close",
+     "label": "Close 15m",
+     "value": 5.231,
+     "unit": null,
+     "source": "Binance klines 15m",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T02",
+     "key": "tf.15m.rsi",
+     "label": "RSI(14) 15m",
+     "value": 55.29,
+     "unit": null,
+     "source": "Binance klines 15m",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T03",
+     "key": "tf.15m.macd_hist",
+     "label": "MACD histogram 15m",
+     "value": -0.011607,
+     "unit": null,
+     "source": "Binance klines 15m",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T04",
+     "key": "tf.15m.ema20",
+     "label": "EMA20 15m",
+     "value": 5.2256,
+     "unit": null,
+     "source": "Binance klines 15m",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T05",
+     "key": "tf.15m.ema50",
+     "label": "EMA50 15m",
+     "value": 5.113,
+     "unit": null,
+     "source": "Binance klines 15m",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T06",
+     "key": "tf.15m.bb_width_pct",
+     "label": "Bollinger width 15m",
+     "value": 3.38,
+     "unit": "%",
+     "source": "Binance klines 15m",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T07",
+     "key": "tf.15m.atr",
+     "label": "ATR(14) 15m",
+     "value": 0.047257,
+     "unit": null,
+     "source": "Binance klines 15m",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T08",
+     "key": "tf.15m.adx",
+     "label": "ADX(14) 15m",
+     "value": 50.74,
+     "unit": null,
+     "source": "Binance klines 15m",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T09",
+     "key": "tf.15m.er",
+     "label": "Efficiency ratio(10) 15m",
+     "value": 0.053,
+     "unit": null,
+     "source": "Binance klines 15m",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T10",
+     "key": "tf.15m.regime",
+     "label": "Regime 15m",
+     "value": "trending_up",
+     "unit": null,
+     "source": "Binance klines 15m",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T11",
+     "key": "tf.1h.close",
+     "label": "Close 1h",
+     "value": 5.231,
+     "unit": null,
+     "source": "Binance klines 1h",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T12",
+     "key": "tf.1h.rsi",
+     "label": "RSI(14) 1h",
+     "value": 66.36,
+     "unit": null,
+     "source": "Binance klines 1h",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T13",
+     "key": "tf.1h.macd_hist",
+     "label": "MACD histogram 1h",
+     "value": 0.029809,
+     "unit": null,
+     "source": "Binance klines 1h",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T14",
+     "key": "tf.1h.ema20",
+     "label": "EMA20 1h",
+     "value": 5.058,
+     "unit": null,
+     "source": "Binance klines 1h",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T15",
+     "key": "tf.1h.ema50",
+     "label": "EMA50 1h",
+     "value": 4.9714,
+     "unit": null,
+     "source": "Binance klines 1h",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T16",
+     "key": "tf.1h.bb_width_pct",
+     "label": "Bollinger width 1h",
+     "value": 16.73,
+     "unit": "%",
+     "source": "Binance klines 1h",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T17",
+     "key": "tf.1h.atr",
+     "label": "ATR(14) 1h",
+     "value": 0.096734,
+     "unit": null,
+     "source": "Binance klines 1h",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T18",
+     "key": "tf.1h.adx",
+     "label": "ADX(14) 1h",
+     "value": 33.09,
+     "unit": null,
+     "source": "Binance klines 1h",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T19",
+     "key": "tf.1h.er",
+     "label": "Efficiency ratio(10) 1h",
+     "value": 0.453,
+     "unit": null,
+     "source": "Binance klines 1h",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T20",
+     "key": "tf.1h.regime",
+     "label": "Regime 1h",
+     "value": "trending_up",
+     "unit": null,
+     "source": "Binance klines 1h",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T21",
+     "key": "tf.4h.close",
+     "label": "Close 4h",
+     "value": 5.231,
+     "unit": null,
+     "source": "Binance klines 4h",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T22",
+     "key": "tf.4h.rsi",
+     "label": "RSI(14) 4h",
+     "value": 57.79,
+     "unit": null,
+     "source": "Binance klines 4h",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T23",
+     "key": "tf.4h.macd_hist",
+     "label": "MACD histogram 4h",
+     "value": 0.03596,
+     "unit": null,
+     "source": "Binance klines 4h",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T24",
+     "key": "tf.4h.ema20",
+     "label": "EMA20 4h",
+     "value": 4.9689,
+     "unit": null,
+     "source": "Binance klines 4h",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T25",
+     "key": "tf.4h.ema50",
+     "label": "EMA50 4h",
+     "value": 4.9541,
+     "unit": null,
+     "source": "Binance klines 4h",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T26",
+     "key": "tf.4h.bb_width_pct",
+     "label": "Bollinger width 4h",
+     "value": 21.97,
+     "unit": "%",
+     "source": "Binance klines 4h",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T27",
+     "key": "tf.4h.atr",
+     "label": "ATR(14) 4h",
+     "value": 0.238503,
+     "unit": null,
+     "source": "Binance klines 4h",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T28",
+     "key": "tf.4h.adx",
+     "label": "ADX(14) 4h",
+     "value": 16.58,
+     "unit": null,
+     "source": "Binance klines 4h",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T29",
+     "key": "tf.4h.er",
+     "label": "Efficiency ratio(10) 4h",
+     "value": 0.494,
+     "unit": null,
+     "source": "Binance klines 4h",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T30",
+     "key": "tf.4h.regime",
+     "label": "Regime 4h",
+     "value": "ranging",
+     "unit": null,
+     "source": "Binance klines 4h",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T31",
+     "key": "tf.1d.close",
+     "label": "Close 1d",
+     "value": 5.231,
+     "unit": null,
+     "source": "Binance klines 1d",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T32",
+     "key": "tf.1d.rsi",
+     "label": "RSI(14) 1d",
+     "value": 60.8,
+     "unit": null,
+     "source": "Binance klines 1d",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T33",
+     "key": "tf.1d.macd_hist",
+     "label": "MACD histogram 1d",
+     "value": -0.087865,
+     "unit": null,
+     "source": "Binance klines 1d",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T34",
+     "key": "tf.1d.ema20",
+     "label": "EMA20 1d",
+     "value": 4.6494,
+     "unit": null,
+     "source": "Binance klines 1d",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T35",
+     "key": "tf.1d.ema50",
+     "label": "EMA50 1d",
+     "value": 3.7338,
+     "unit": null,
+     "source": "Binance klines 1d",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T36",
+     "key": "tf.1d.bb_width_pct",
+     "label": "Bollinger width 1d",
+     "value": 27.3,
+     "unit": "%",
+     "source": "Binance klines 1d",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T37",
+     "key": "tf.1d.atr",
+     "label": "ATR(14) 1d",
+     "value": 0.529911,
+     "unit": null,
+     "source": "Binance klines 1d",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T38",
+     "key": "tf.1d.adx",
+     "label": "ADX(14) 1d",
+     "value": 52.47,
+     "unit": null,
+     "source": "Binance klines 1d",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T39",
+     "key": "tf.1d.er",
+     "label": "Efficiency ratio(10) 1d",
+     "value": 0.032,
+     "unit": null,
+     "source": "Binance klines 1d",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T40",
+     "key": "tf.1d.regime",
+     "label": "Regime 1d",
+     "value": "trending_up",
+     "unit": null,
+     "source": "Binance klines 1d",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T41",
+     "key": "confluence.bull_count",
+     "label": "Timeframes trending up",
+     "value": 3,
+     "unit": null,
+     "source": "Derived from regimes 15m,1h,4h,1d",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T42",
+     "key": "confluence.bear_count",
+     "label": "Timeframes trending down",
+     "value": 0,
+     "unit": null,
+     "source": "Derived from regimes 15m,1h,4h,1d",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T43",
+     "key": "price.change_24h_pct",
+     "label": "Price change 24h",
+     "value": 7.24,
+     "unit": "%",
+     "source": "Binance klines 1h",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T44",
+     "key": "level.support.1",
+     "label": "Support 1",
+     "value": 5.066,
+     "unit": null,
+     "source": "Swing pivots (fractal 2/2) on Binance 4h + 1d",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T45",
+     "key": "level.support.1.distance_pct",
+     "label": "Distance to support 1",
+     "value": -3.15,
+     "unit": "%",
+     "source": "Swing pivots (fractal 2/2) on Binance 4h + 1d",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T46",
+     "key": "level.support.2",
+     "label": "Support 2",
+     "value": 5.05,
+     "unit": null,
+     "source": "Swing pivots (fractal 2/2) on Binance 4h + 1d",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T47",
+     "key": "level.support.2.distance_pct",
+     "label": "Distance to support 2",
+     "value": -3.46,
+     "unit": "%",
+     "source": "Swing pivots (fractal 2/2) on Binance 4h + 1d",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T48",
+     "key": "level.resistance.1",
+     "label": "Resistance 1",
+     "value": 5.37,
+     "unit": null,
+     "source": "Swing pivots (fractal 2/2) on Binance 4h + 1d",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T49",
+     "key": "level.resistance.1.distance_pct",
+     "label": "Distance to resistance 1",
+     "value": 2.66,
+     "unit": "%",
+     "source": "Swing pivots (fractal 2/2) on Binance 4h + 1d",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T50",
+     "key": "level.resistance.2",
+     "label": "Resistance 2",
+     "value": 5.499,
+     "unit": null,
+     "source": "Swing pivots (fractal 2/2) on Binance 4h + 1d",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T51",
+     "key": "level.resistance.2.distance_pct",
+     "label": "Distance to resistance 2",
+     "value": 5.12,
+     "unit": "%",
+     "source": "Swing pivots (fractal 2/2) on Binance 4h + 1d",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T52",
+     "key": "level.prev_day_high",
+     "label": "Previous day high",
+     "value": 4.98,
+     "unit": null,
+     "source": "Binance klines 1d",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T53",
+     "key": "level.prev_day_low",
+     "label": "Previous day low",
+     "value": 4.445,
+     "unit": null,
+     "source": "Binance klines 1d",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T54",
+     "key": "level.week_high",
+     "label": "7-day high",
+     "value": 5.595,
+     "unit": null,
+     "source": "Binance klines 1d",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T55",
+     "key": "level.week_low",
+     "label": "7-day low",
+     "value": 4.301,
+     "unit": null,
+     "source": "Binance klines 1d",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T56",
+     "key": "deriv.funding_now_pct",
+     "label": "Funding rate (current)",
+     "value": 0.01,
+     "unit": "%",
+     "source": "Binance USD-M Futures",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T57",
+     "key": "deriv.funding_avg7d_pct",
+     "label": "Funding rate 7-day mean",
+     "value": 0.0063,
+     "unit": "%",
+     "source": "Binance USD-M Futures",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T58",
+     "key": "deriv.basis_pct",
+     "label": "Mark vs index basis",
+     "value": -0.0363,
+     "unit": "%",
+     "source": "Binance USD-M Futures",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T59",
+     "key": "deriv.oi_now_usd",
+     "label": "Open interest (USD)",
+     "value": 288842286.0,
+     "unit": "USD",
+     "source": "Binance USD-M Futures",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T60",
+     "key": "deriv.oi_change_24h_pct",
+     "label": "Open interest change 24h",
+     "value": 17.39,
+     "unit": "%",
+     "source": "Binance USD-M Futures",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T61",
+     "key": "deriv.oi_change_7d_pct",
+     "label": "Open interest change 7d",
+     "value": 19.72,
+     "unit": "%",
+     "source": "Binance USD-M Futures",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T62",
+     "key": "deriv.top_trader_long_ratio",
+     "label": "Top-trader long share",
+     "value": 69.2,
+     "unit": "%",
+     "source": "Binance USD-M Futures",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T63",
+     "key": "deriv.global_long_ratio",
+     "label": "All-account long share",
+     "value": 54.6,
+     "unit": "%",
+     "source": "Binance USD-M Futures",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T64",
+     "key": "liq.above.1",
+     "label": "Strongest liquidation cluster above",
+     "value": 5.6687,
+     "unit": null,
+     "source": "Liquidation heatmap (Binance futures, 1w)",
+     "as_of": "2026-10-10T11:01:58+00:00",
+     "volume_usd": 3823629.87
+    },
+    {
+     "id": "T65",
+     "key": "liq.above.1.distance_pct",
+     "label": "Distance to liquidation cluster above",
+     "value": 8.39,
+     "unit": "%",
+     "source": "Liquidation heatmap (Binance futures, 1w)",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T66",
+     "key": "liq.below.1",
+     "label": "Strongest liquidation cluster below",
+     "value": 4.594,
+     "unit": null,
+     "source": "Liquidation heatmap (Binance futures, 1w)",
+     "as_of": "2026-10-10T11:01:58+00:00",
+     "volume_usd": 3811774.21
+    },
+    {
+     "id": "T67",
+     "key": "liq.below.1.distance_pct",
+     "label": "Distance to liquidation cluster below",
+     "value": -12.16,
+     "unit": "%",
+     "source": "Liquidation heatmap (Binance futures, 1w)",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T68",
+     "key": "event.macro.1",
+     "label": "CPI lõi Mỹ (so với tháng trước)",
+     "value": "Core Inflation Rate MoM",
+     "unit": null,
+     "source": "Macro calendar (synced)",
+     "as_of": "2026-10-10T11:01:58+00:00",
+     "scheduled_at": "2026-10-14T12:30:00.000Z",
+     "impact_level": "high",
+     "consensus": 0.2,
+     "previous": 0.3
+    },
+    {
+     "id": "T69",
+     "key": "event.macro.2",
+     "label": "CPI lõi Mỹ (so với cùng kỳ)",
+     "value": "Core Inflation Rate YoY",
+     "unit": null,
+     "source": "Macro calendar (synced)",
+     "as_of": "2026-10-10T11:01:58+00:00",
+     "scheduled_at": "2026-10-14T12:30:00.000Z",
+     "impact_level": "high",
+     "consensus": 2.5,
+     "previous": 2.4
+    },
+    {
+     "id": "T70",
+     "key": "event.macro.3",
+     "label": "Lạm phát CPI Mỹ (so với cùng kỳ)",
+     "value": "Inflation Rate YoY",
+     "unit": null,
+     "source": "Macro calendar (synced)",
+     "as_of": "2026-10-10T11:01:58+00:00",
+     "scheduled_at": "2026-10-14T12:30:00.000Z",
+     "impact_level": "high",
+     "consensus": 3.6,
+     "previous": 3.4
+    },
+    {
+     "id": "T71",
+     "key": "analog.1d.n",
+     "label": "Similar past setups (1d)",
+     "value": 23,
+     "unit": null,
+     "source": "Historical analogs on 1000 Binance 1d bars (past statistics, not a forecast)",
+     "as_of": "2026-10-10T11:01:58+00:00",
+     "conditions": {
+      "rsi_now": 60.8,
+      "rsi_tolerance": 8.0,
+      "ema20_above_ema50": true,
+      "regime": "trending_up"
+     }
+    },
+    {
+     "id": "T72",
+     "key": "analog.1d.h1d.median_pct",
+     "label": "After 1d: median_pct (1d analogs)",
+     "value": 0.21,
+     "unit": "%",
+     "source": "Historical analogs on 1000 Binance 1d bars (past statistics, not a forecast)",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T73",
+     "key": "analog.1d.h1d.mean_pct",
+     "label": "After 1d: mean_pct (1d analogs)",
+     "value": -0.47,
+     "unit": "%",
+     "source": "Historical analogs on 1000 Binance 1d bars (past statistics, not a forecast)",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T74",
+     "key": "analog.1d.h1d.pct_positive",
+     "label": "After 1d: pct_positive (1d analogs)",
+     "value": 52.2,
+     "unit": "%",
+     "source": "Historical analogs on 1000 Binance 1d bars (past statistics, not a forecast)",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T75",
+     "key": "analog.1d.h1d.worst_pct",
+     "label": "After 1d: worst_pct (1d analogs)",
+     "value": -10.15,
+     "unit": "%",
+     "source": "Historical analogs on 1000 Binance 1d bars (past statistics, not a forecast)",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T76",
+     "key": "analog.1d.h1d.best_pct",
+     "label": "After 1d: best_pct (1d analogs)",
+     "value": 7.94,
+     "unit": "%",
+     "source": "Historical analogs on 1000 Binance 1d bars (past statistics, not a forecast)",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T77",
+     "key": "analog.1d.h3d.median_pct",
+     "label": "After 3d: median_pct (1d analogs)",
+     "value": 1.72,
+     "unit": "%",
+     "source": "Historical analogs on 1000 Binance 1d bars (past statistics, not a forecast)",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T78",
+     "key": "analog.1d.h3d.mean_pct",
+     "label": "After 3d: mean_pct (1d analogs)",
+     "value": 2.32,
+     "unit": "%",
+     "source": "Historical analogs on 1000 Binance 1d bars (past statistics, not a forecast)",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T79",
+     "key": "analog.1d.h3d.pct_positive",
+     "label": "After 3d: pct_positive (1d analogs)",
+     "value": 52.2,
+     "unit": "%",
+     "source": "Historical analogs on 1000 Binance 1d bars (past statistics, not a forecast)",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T80",
+     "key": "analog.1d.h3d.worst_pct",
+     "label": "After 3d: worst_pct (1d analogs)",
+     "value": -9.57,
+     "unit": "%",
+     "source": "Historical analogs on 1000 Binance 1d bars (past statistics, not a forecast)",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T81",
+     "key": "analog.1d.h3d.best_pct",
+     "label": "After 3d: best_pct (1d analogs)",
+     "value": 27.46,
+     "unit": "%",
+     "source": "Historical analogs on 1000 Binance 1d bars (past statistics, not a forecast)",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T82",
+     "key": "analog.1d.h7d.median_pct",
+     "label": "After 7d: median_pct (1d analogs)",
+     "value": -4.59,
+     "unit": "%",
+     "source": "Historical analogs on 1000 Binance 1d bars (past statistics, not a forecast)",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T83",
+     "key": "analog.1d.h7d.mean_pct",
+     "label": "After 7d: mean_pct (1d analogs)",
+     "value": 3.43,
+     "unit": "%",
+     "source": "Historical analogs on 1000 Binance 1d bars (past statistics, not a forecast)",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T84",
+     "key": "analog.1d.h7d.pct_positive",
+     "label": "After 7d: pct_positive (1d analogs)",
+     "value": 39.1,
+     "unit": "%",
+     "source": "Historical analogs on 1000 Binance 1d bars (past statistics, not a forecast)",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T85",
+     "key": "analog.1d.h7d.worst_pct",
+     "label": "After 7d: worst_pct (1d analogs)",
+     "value": -24.76,
+     "unit": "%",
+     "source": "Historical analogs on 1000 Binance 1d bars (past statistics, not a forecast)",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T86",
+     "key": "analog.1d.h7d.best_pct",
+     "label": "After 7d: best_pct (1d analogs)",
+     "value": 72.99,
+     "unit": "%",
+     "source": "Historical analogs on 1000 Binance 1d bars (past statistics, not a forecast)",
+     "as_of": "2026-10-10T11:01:58+00:00"
+    },
+    {
+     "id": "T87",
+     "key": "analog.4h.n",
+     "label": "Similar past setups (4h)",
+     "value": 12,
+     "unit": null,
+     "source": "Historical analogs on 1000 Binance 4h bars (past statistics, not a forecast)",
+     "as_of": "2026-10-10T11:01:58+00:00",
+     "conditions": {
+      "rsi_now": 57.79,
+      "rsi_tolerance": 8.0,
+      "ema20_above_ema50": true,
+      "regime": "ranging"
+     }
+    }
+   ],
+   "missing": [
+    "liq.above.2",
+    "liq.above.2.distance_pct",
+    "liq.below.2",
+    "liq.below.2.distance_pct"
+   ]
+  }
+ },
+ "verdict_detail": {
+  "verdict": "BULLISH",
+  "score": 0.503,
+  "confidence": 58.2,
+  "components": [
+   {
+    "name": "trend",
+    "value": 0.75,
+    "weight": 0.35,
+    "reason_fact_ids": [
+     "T41",
+     "T42"
+    ]
+   },
+   {
+    "name": "momentum",
+    "value": 0.232,
+    "weight": 0.2,
+    "reason_fact_ids": [
+     "T22",
+     "T23",
+     "T32",
+     "T33"
+    ]
+   },
+   {
+    "name": "derivatives",
+    "value": 0.407,
+    "weight": 0.2,
+    "reason_fact_ids": [
+     "T56",
+     "T57",
+     "T60",
+     "T43",
+     "T31",
+     "T34"
+    ]
+   },
+   {
+    "name": "positioning",
+    "value": 1.0,
+    "weight": 0.1,
+    "reason_fact_ids": [
+     "T62"
+    ]
+   },
+   {
+    "name": "analog",
+    "value": 0.088,
+    "weight": 0.15,
+    "reason_fact_ids": [
+     "T71",
+     "T79"
+    ]
+   }
+  ],
+  "event_risk": null
+ },
+ "scenarios": {
+  "bull": {
+   "direction": "bull",
+   "trigger": {
+    "type": "close_above",
+    "timeframe": "4h",
+    "level": 5.37
+   },
+   "entry_zone": [
+    5.37,
+    5.4296
+   ],
+   "stop_loss": 5.1315,
+   "tp1": 5.499,
+   "tp2": 5.6687,
+   "tp3": 5.7874,
+   "risk_reward": {
+    "tp1": 0.37,
+    "tp2": 1.0,
+    "tp3": 1.44
+   },
+   "invalidation": {
+    "type": "close_below",
+    "timeframe": "4h",
+    "level": 5.1315
+   },
+   "fact_ids": [
+    "T48",
+    "T27",
+    "T50",
+    "T64"
+   ]
+  },
+  "bear": {
+   "direction": "bear",
+   "trigger": {
+    "type": "close_below",
+    "timeframe": "4h",
+    "level": 5.066
+   },
+   "entry_zone": [
+    5.0064,
+    5.066
+   ],
+   "stop_loss": 5.3045,
+   "tp1": 4.594,
+   "tp2": 4.4101,
+   "tp3": 4.0524,
+   "risk_reward": {
+    "tp1": 1.65,
+    "tp2": 2.33,
+    "tp3": 3.67
+   },
+   "invalidation": {
+    "type": "close_above",
+    "timeframe": "4h",
+    "level": 5.3045
+   },
+   "fact_ids": [
+    "T44",
+    "T27",
+    "T46",
+    "T66"
+   ]
+  }
+ },
+ "quality": {
+  "status": "ok",
+  "facts_count": 182,
+  "bullet_count": 36,
+  "removed_bullets": [
+   {
+    "text": "Đồng thuận xu hướng rất mạnh: 3 khung tăng (15m, 1h, 1d) và 0 khung giảm, với 4h chỉ ở trạng thái ranging — đây là lý do thành phần trend trong verdict đạt 0.75.",
+    "unverified_numbers": [
+     "0.75"
+    ]
+   },
+   {
+    "text": "Thống kê quá khứ (23 mẫu tương tự trên 1000 nến 1d, chỉ là dữ liệu lịch sử, không phải dự báo): sau 1 ngày trung vị 0.21 % và 52.2 % dương; sau 3 ngày trung vị 1.72 %; nhưng sau 7 ngày trung vị -4.59 % với chỉ 39.1 % dương — cho thấy tín hiệu này từng thất bại trong khung 1 tuần.",
+    "unverified_numbers": [
+     "1000"
+    ]
+   },
+   {
+    "text": "Verdict BULLISH với score 0.503 và confidence 58.2 — mức tin cậy trung bình, không phải tín hiệu mạnh; thành phần analog chỉ 0.088 và momentum 0.232 đang kéo điểm xuống.",
+    "unverified_numbers": [
+     "0.232"
+    ]
+   }
+  ],
+  "unverified_numbers": [],
+  "llm_engine": "DEEPSEEK",
+  "latency_ms": {
+   "fact_sheet": 6808,
+   "llm": 14806,
+   "total": 21631
+  }
+ }
+}
