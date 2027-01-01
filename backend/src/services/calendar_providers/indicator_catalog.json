@@ -1,0 +1,485 @@
+{
+  "_doc": "Canonical macro indicator catalog. Matching: country (upper case) + exact title (case-insensitive, extra spaces ignored) against 'titles'. Regex is used only for 'speech_patterns'. crypto_tier: impact on crypto, overrides the source importance.",
+  "version": "2026-10-10",
+  "entries": [
+    {
+      "canonical_key": "US.FED_RATE_DECISION",
+      "country": "US",
+      "titles": [
+        "Fed Interest Rate Decision"
+      ],
+      "name_vi": "Quyết định lãi suất Fed",
+      "group": "interest_rate_decision",
+      "crypto_tier": "high"
+    },
+    {
+      "canonical_key": "US.FED_PRESS_CONF",
+      "country": "US",
+      "titles": [
+        "Fed Press Conference"
+      ],
+      "name_vi": "Họp báo của Fed sau cuộc họp FOMC",
+      "group": "central_bank",
+      "crypto_tier": "high"
+    },
+    {
+      "canonical_key": "US.FOMC_MINUTES",
+      "country": "US",
+      "titles": [
+        "FOMC Minutes"
+      ],
+      "name_vi": "Biên bản cuộc họp FOMC",
+      "group": "central_bank",
+      "crypto_tier": "high"
+    },
+    {
+      "canonical_key": "US.FOMC_PROJECTIONS",
+      "country": "US",
+      "titles": [
+        "FOMC Economic Projections"
+      ],
+      "name_vi": "Dự phóng kinh tế của FOMC (SEP)",
+      "group": "central_bank",
+      "crypto_tier": "high"
+    },
+    {
+      "canonical_key": "US.FED_BEIGE_BOOK",
+      "country": "US",
+      "titles": [
+        "Fed Beige Book"
+      ],
+      "name_vi": "Báo cáo Beige Book của Fed",
+      "group": "central_bank",
+      "crypto_tier": "medium"
+    },
+    {
+      "canonical_key": "US.CPI_YOY",
+      "country": "US",
+      "titles": [
+        "Inflation Rate YoY"
+      ],
+      "name_vi": "Lạm phát CPI Mỹ (so với cùng kỳ)",
+      "group": "inflation",
+      "crypto_tier": "high"
+    },
+    {
+      "canonical_key": "US.CPI_MOM",
+      "country": "US",
+      "titles": [
+        "Inflation Rate MoM"
+      ],
+      "name_vi": "Lạm phát CPI Mỹ (so với tháng trước)",
+      "group": "inflation",
+      "crypto_tier": "high"
+    },
+    {
+      "canonical_key": "US.CORE_CPI_YOY",
+      "country": "US",
+      "titles": [
+        "Core Inflation Rate YoY"
+      ],
+      "name_vi": "CPI lõi Mỹ (so với cùng kỳ)",
+      "group": "inflation",
+      "crypto_tier": "high"
+    },
+    {
+      "canonical_key": "US.CORE_CPI_MOM",
+      "country": "US",
+      "titles": [
+        "Core Inflation Rate MoM"
+      ],
+      "name_vi": "CPI lõi Mỹ (so với tháng trước)",
+      "group": "inflation",
+      "crypto_tier": "high"
+    },
+    {
+      "canonical_key": "US.CPI_INDEX",
+      "country": "US",
+      "titles": [
+        "CPI"
+      ],
+      "name_vi": "Chỉ số giá tiêu dùng CPI Mỹ (giá trị chỉ số)",
+      "group": "inflation",
+      "crypto_tier": "medium"
+    },
+    {
+      "canonical_key": "US.CPI_INDEX_SA",
+      "country": "US",
+      "titles": [
+        "CPI s.a"
+      ],
+      "name_vi": "Chỉ số CPI Mỹ đã điều chỉnh mùa vụ",
+      "group": "inflation",
+      "crypto_tier": "medium"
+    },
+    {
+      "canonical_key": "US.PPI_MOM",
+      "country": "US",
+      "titles": [
+        "PPI MoM"
+      ],
+      "name_vi": "Chỉ số giá sản xuất PPI Mỹ (so với tháng trước)",
+      "group": "inflation",
+      "crypto_tier": "medium"
+    },
+    {
+      "canonical_key": "US.CORE_PPI_MOM",
+      "country": "US",
+      "titles": [
+        "Core PPI MoM"
+      ],
+      "name_vi": "PPI lõi Mỹ (so với tháng trước)",
+      "group": "inflation",
+      "crypto_tier": "medium"
+    },
+    {
+      "canonical_key": "US.CORE_PCE_MOM",
+      "country": "US",
+      "titles": [
+        "Core PCE Price Index MoM"
+      ],
+      "name_vi": "Chỉ số giá PCE lõi Mỹ (so với tháng trước)",
+      "group": "inflation",
+      "crypto_tier": "high"
+    },
+    {
+      "canonical_key": "US.CORE_PCE_YOY",
+      "country": "US",
+      "titles": [
+        "Core PCE Price Index YoY"
+      ],
+      "name_vi": "Chỉ số giá PCE lõi Mỹ (so với cùng kỳ)",
+      "group": "inflation",
+      "crypto_tier": "high"
+    },
+    {
+      "canonical_key": "US.PCE_YOY",
+      "country": "US",
+      "titles": [
+        "PCE Price Index YoY"
+      ],
+      "name_vi": "Chỉ số giá PCE Mỹ (so với cùng kỳ)",
+      "group": "inflation",
+      "crypto_tier": "medium"
+    },
+    {
+      "canonical_key": "US.NFP",
+      "country": "US",
+      "titles": [
+        "Non Farm Payrolls"
+      ],
+      "name_vi": "Bảng lương phi nông nghiệp Mỹ (NFP)",
+      "group": "employment",
+      "crypto_tier": "high"
+    },
+    {
+      "canonical_key": "US.UNEMPLOYMENT",
+      "country": "US",
+      "titles": [
+        "Unemployment Rate"
+      ],
+      "name_vi": "Tỷ lệ thất nghiệp Mỹ",
+      "group": "employment",
+      "crypto_tier": "high"
+    },
+    {
+      "canonical_key": "US.AHE_MOM",
+      "country": "US",
+      "titles": [
+        "Average Hourly Earnings MoM"
+      ],
+      "name_vi": "Thu nhập bình quân theo giờ Mỹ (so với tháng trước)",
+      "group": "employment",
+      "crypto_tier": "medium"
+    },
+    {
+      "canonical_key": "US.AHE_YOY",
+      "country": "US",
+      "titles": [
+        "Average Hourly Earnings YoY"
+      ],
+      "name_vi": "Thu nhập bình quân theo giờ Mỹ (so với cùng kỳ)",
+      "group": "employment",
+      "crypto_tier": "medium"
+    },
+    {
+      "canonical_key": "US.ADP",
+      "country": "US",
+      "titles": [
+        "ADP Employment Change"
+      ],
+      "name_vi": "Thay đổi việc làm ADP Mỹ",
+      "group": "employment",
+      "crypto_tier": "medium"
+    },
+    {
+      "canonical_key": "US.ADP_WEEKLY",
+      "country": "US",
+      "titles": [
+        "ADP Employment Change Weekly"
+      ],
+      "name_vi": "Thay đổi việc làm ADP Mỹ (hàng tuần)",
+      "group": "employment",
+      "crypto_tier": "medium"
+    },
+    {
+      "canonical_key": "US.JOBLESS_CLAIMS",
+      "country": "US",
+      "titles": [
+        "Initial Jobless Claims"
+      ],
+      "name_vi": "Số đơn xin trợ cấp thất nghiệp lần đầu Mỹ",
+      "group": "employment",
+      "crypto_tier": "medium"
+    },
+    {
+      "canonical_key": "US.JOLTS",
+      "country": "US",
+      "titles": [
+        "JOLTs Job Openings"
+      ],
+      "name_vi": "Số việc làm cần tuyển JOLTS Mỹ",
+      "group": "employment",
+      "crypto_tier": "medium"
+    },
+    {
+      "canonical_key": "US.GDP_QOQ_ADV",
+      "country": "US",
+      "titles": [
+        "GDP Growth Rate QoQ Adv"
+      ],
+      "name_vi": "Tăng trưởng GDP Mỹ theo quý (ước tính sơ bộ)",
+      "group": "growth",
+      "crypto_tier": "high"
+    },
+    {
+      "canonical_key": "US.GDP_QOQ_2ND",
+      "country": "US",
+      "titles": [
+        "GDP Growth Rate QoQ 2nd Est"
+      ],
+      "name_vi": "Tăng trưởng GDP Mỹ theo quý (ước tính lần 2)",
+      "group": "growth",
+      "crypto_tier": "medium"
+    },
+    {
+      "canonical_key": "US.GDP_QOQ_FINAL",
+      "country": "US",
+      "titles": [
+        "GDP Growth Rate QoQ Final"
+      ],
+      "name_vi": "Tăng trưởng GDP Mỹ theo quý (số liệu cuối)",
+      "group": "growth",
+      "crypto_tier": "medium"
+    },
+    {
+      "canonical_key": "US.ISM_MFG",
+      "country": "US",
+      "titles": [
+        "ISM Manufacturing PMI"
+      ],
+      "name_vi": "Chỉ số PMI sản xuất ISM Mỹ",
+      "group": "growth",
+      "crypto_tier": "medium"
+    },
+    {
+      "canonical_key": "US.ISM_SERVICES",
+      "country": "US",
+      "titles": [
+        "ISM Services PMI"
+      ],
+      "name_vi": "Chỉ số PMI dịch vụ ISM Mỹ",
+      "group": "growth",
+      "crypto_tier": "medium"
+    },
+    {
+      "canonical_key": "US.RETAIL_SALES_MOM",
+      "country": "US",
+      "titles": [
+        "Retail Sales MoM"
+      ],
+      "name_vi": "Doanh số bán lẻ Mỹ (so với tháng trước)",
+      "group": "growth",
+      "crypto_tier": "medium"
+    },
+    {
+      "canonical_key": "US.MICHIGAN_PREL",
+      "country": "US",
+      "titles": [
+        "Michigan Consumer Sentiment Prel"
+      ],
+      "name_vi": "Niềm tin người tiêu dùng Michigan (sơ bộ)",
+      "group": "sentiment",
+      "crypto_tier": "medium"
+    },
+    {
+      "canonical_key": "US.MICHIGAN_FINAL",
+      "country": "US",
+      "titles": [
+        "Michigan Consumer Sentiment Final"
+      ],
+      "name_vi": "Niềm tin người tiêu dùng Michigan (cuối kỳ)",
+      "group": "sentiment",
+      "crypto_tier": "medium"
+    },
+    {
+      "canonical_key": "US.CB_CONFIDENCE",
+      "country": "US",
+      "titles": [
+        "CB Consumer Confidence"
+      ],
+      "name_vi": "Niềm tin người tiêu dùng Conference Board",
+      "group": "sentiment",
+      "crypto_tier": "medium"
+    },
+    {
+      "canonical_key": "EU.ECB_RATE_DECISION",
+      "country": "EU",
+      "titles": [
+        "ECB Interest Rate Decision"
+      ],
+      "name_vi": "Quyết định lãi suất ECB",
+      "group": "interest_rate_decision",
+      "crypto_tier": "medium"
+    },
+    {
+      "canonical_key": "EU.ECB_DEPOSIT_RATE",
+      "country": "EU",
+      "titles": [
+        "Deposit Facility Rate"
+      ],
+      "name_vi": "Lãi suất tiền gửi ECB",
+      "group": "interest_rate_decision",
+      "crypto_tier": "medium"
+    },
+    {
+      "canonical_key": "EU.ECB_PRESS_CONF",
+      "country": "EU",
+      "titles": [
+        "ECB Press Conference"
+      ],
+      "name_vi": "Họp báo của ECB",
+      "group": "central_bank",
+      "crypto_tier": "medium"
+    },
+    {
+      "canonical_key": "EU.CPI_YOY_FLASH",
+      "country": "EU",
+      "titles": [
+        "Inflation Rate YoY Flash"
+      ],
+      "name_vi": "Lạm phát Eurozone (so với cùng kỳ, sơ bộ)",
+      "group": "inflation",
+      "crypto_tier": "medium"
+    },
+    {
+      "canonical_key": "EU.CORE_CPI_YOY_FLASH",
+      "country": "EU",
+      "titles": [
+        "Core Inflation Rate YoY Flash"
+      ],
+      "name_vi": "Lạm phát lõi Eurozone (so với cùng kỳ, sơ bộ)",
+      "group": "inflation",
+      "crypto_tier": "medium"
+    },
+    {
+      "canonical_key": "GB.BOE_RATE_DECISION",
+      "country": "GB",
+      "titles": [
+        "BoE Interest Rate Decision"
+      ],
+      "name_vi": "Quyết định lãi suất Ngân hàng Anh (BoE)",
+      "group": "interest_rate_decision",
+      "crypto_tier": "medium"
+    },
+    {
+      "canonical_key": "JP.BOJ_RATE_DECISION",
+      "country": "JP",
+      "titles": [
+        "BoJ Interest Rate Decision"
+      ],
+      "name_vi": "Quyết định lãi suất Ngân hàng Nhật Bản (BoJ)",
+      "group": "interest_rate_decision",
+      "crypto_tier": "medium"
+    },
+    {
+      "canonical_key": "CN.GDP_YOY",
+      "country": "CN",
+      "titles": [
+        "GDP Growth Rate YoY"
+      ],
+      "name_vi": "Tăng trưởng GDP Trung Quốc (so với cùng kỳ)",
+      "group": "growth",
+      "crypto_tier": "medium"
+    },
+    {
+      "canonical_key": "CN.LPR_1Y",
+      "country": "CN",
+      "titles": [
+        "Loan Prime Rate 1Y"
+      ],
+      "name_vi": "Lãi suất cho vay cơ bản 1 năm Trung Quốc (LPR)",
+      "group": "interest_rate_decision",
+      "crypto_tier": "medium"
+    }
+  ],
+  "speech_patterns": [
+    {
+      "country": "US",
+      "regex": "^Fed Chair (?P<name>[\\w\\-'.]+) Speech$",
+      "canonical_key": "US.FED_CHAIR_SPEECH",
+      "name_vi_template": "Phát biểu của Chủ tịch Fed {name}",
+      "group": "central_bank_speech",
+      "crypto_tier": "high"
+    },
+    {
+      "country": "US",
+      "regex": "^Fed (?P<name>[\\w\\-'.]+) Speech$",
+      "canonical_key": "US.FED_MEMBER_SPEECH",
+      "name_vi_template": "Phát biểu của thành viên Fed {name}",
+      "group": "central_bank_speech",
+      "crypto_tier": null
+    },
+    {
+      "country": "EU",
+      "regex": "^ECB President (?P<name>[\\w\\-'.]+) Speech$",
+      "canonical_key": "EU.ECB_PRESIDENT_SPEECH",
+      "name_vi_template": "Phát biểu của Chủ tịch ECB {name}",
+      "group": "central_bank_speech",
+      "crypto_tier": "medium"
+    },
+    {
+      "country": "EU",
+      "regex": "^ECB (?P<name>[\\w\\-'.]+) Speech$",
+      "canonical_key": "EU.ECB_MEMBER_SPEECH",
+      "name_vi_template": "Phát biểu của thành viên ECB {name}",
+      "group": "central_bank_speech",
+      "crypto_tier": null
+    },
+    {
+      "country": "GB",
+      "regex": "^BoE Gov (?P<name>[\\w\\-'.]+) Speech$",
+      "canonical_key": "GB.BOE_GOV_SPEECH",
+      "name_vi_template": "Phát biểu của Thống đốc BoE {name}",
+      "group": "central_bank_speech",
+      "crypto_tier": null
+    },
+    {
+      "country": "GB",
+      "regex": "^BoE (?P<name>[\\w\\-'.]+) Speech$",
+      "canonical_key": "GB.BOE_MEMBER_SPEECH",
+      "name_vi_template": "Phát biểu của thành viên BoE {name}",
+      "group": "central_bank_speech",
+      "crypto_tier": null
+    },
+    {
+      "country": "JP",
+      "regex": "^BoJ (Gov )?(?P<name>[\\w\\-'.]+) Speech$",
+      "canonical_key": "JP.BOJ_SPEECH",
+      "name_vi_template": "Phát biểu của quan chức BoJ {name}",
+      "group": "central_bank_speech",
+      "crypto_tier": null
+    }
+  ],
+  "_tier_rules": "crypto_tier='high' -> impact_level='high'. crypto_tier='medium' -> impact_level='medium' (ke ca khi nguon bao high). crypto_tier=null -> giu nguyen importance cua nguon. Event KHONG co trong catalog: giu nguyen importance cua nguon, name_vi = NULL (frontend hien title goc tieng Anh), group='other'. Speech pattern duoc thu theo thu tu tu tren xuong, pattern dau tien khop thi dung."
+}
