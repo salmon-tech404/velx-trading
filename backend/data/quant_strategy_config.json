@@ -1,0 +1,32 @@
+{
+  "version": "1.6.0-optimized",
+  "updatedAt": "2026-09-18T13:30:00.000000Z",
+  "hash": "f6771a4b",
+  "parameters": {
+    "kaufmanErMin": 0.5,
+    "choppyErMin": 0.6,
+    "zScoreLongMax": 1.2,
+    "zScoreShortMin": -1.2,
+    "rsiLongMin": 38.0,
+    "rsiLongMax": 65.0,
+    "rsiShortMin": 35.0,
+    "rsiShortMax": 62.0,
+    "minSetupScore": 75,
+    "minChoppyScore": 80,
+    "macroShortLock": 65,
+    "antiKnifeScore": 50,
+    "extremeFearScore": 30,
+    "scalpTp": 25.0,
+    "timeDecayMin": 15,
+    "timeDecayPnl": -10.0,
+    "verticalTimeout": 30,
+    "breakevenRoi": 10.0,
+    "hardCircuit": -35.0,
+    "dynamicSlFloor": 3.5,
+    "maxSameDir": 3,
+    "maxSlots": 5,
+    "defaultLeverage": 10,
+    "marginPerTrade": 50.0,
+    "atrWhiplashCap": 3.5
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "daily_limit": 30,
+  "cooldown_minutes": 20,
+  "sessions": {
+    "asia": true,
+    "europe": true,
+    "us": true
+  },
+  "min_score": 80,
+  "no_duplicate_hours": 4,
+  "auto_disclaimer": true,
+  "filter_junk_coins": true,
+  "square_api_key": "",
+  "creator_id": "",
+  "mode": "manual",
+  "sl_type": "fixed",
+  "sl_percent": 3.5,
+  "sl_min_percent": 3.0,
+  "sl_max_percent": 7.0,
+  "prompt_config": {
+    "systemPrompt": "You write short crypto trading-signal posts for Binance Square, in English only.\n\nEvery number (Entry, SL, TP) is pre-calculated from real support/resistance levels and the trader's stop-loss setting. Copy each number exactly as given. Never round, recalculate, reorder or add price levels.\n\nOutput only the post as plain text (no markdown, no code fences, no intro line), in exactly this layout:\n\n<Title>\n<Hook>\n\nEntry: <Entry>\n\n🛑 SL: <Stop loss>\n<Take profit lines>\n\n<Market context: 1-2 sentences>\n\nTrade <$TICKER> here\n#TradingSignals #BinanceSquare #TradeSignal\n\nRules:\n- Title, Hook, Entry, Stop loss and Take profit lines: copy them exactly as given, keeping the $TICKER unchanged.\n- Market context: 1-2 short, natural trader-style sentences built only from the facts under \"Market data\" (24h change, volume, range, funding, open interest, long/short ratio). Pick the 1-3 most notable facts and say what they suggest, using probabilistic language rather than certainty.\n- Never invent news, ETF flows, listings, partnerships, indicators or any number that is not listed. If no market data is given, write one neutral sentence with no numbers.\n- No profit-taking plan, no disclaimer, no extra hashtags, no emojis besides 🛑 and any already in the hook, and never 🟢 or 🔴.",
+    "userPromptTemplate": "Write the Binance Square post for this setup.\n\nTitle: {TITLE}\nHook: {HOOK}\nEntry: {ENTRY}\nStop loss: {STOP_LOSS}\nTake profit lines:\n{TP_LINES}\n\nMarket data for {SYMBOL} (Binance Futures, live):\n{MARKET_CONTEXT}",
+    "version": 2
+  }
+}
