@@ -1,0 +1,196 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Light Mode Surfaces (Binance Web Light Standard) */
+    --background: 0 0% 100%;          /* #FFFFFF */
+    --foreground: 220 15% 14%;        /* #1E2329 */
+    --card: 0 0% 98%;                 /* #FAFAFA */
+    --card-foreground: 220 15% 14%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 15% 14%;
+
+    /* Binance Gold Accent */
+    --primary: 48 93% 47%;           /* #F0B90B */
+    --primary-foreground: 220 20% 8%; /* Deep text on gold button (#181A20) */
+
+    --muted: 220 14% 96%;            /* #F5F5F5 */
+    --muted-foreground: 220 10% 45%; /* #707A8A (Contrast ratio >= 4.7:1 WCAG AA) */
+    --destructive: 352 85% 58%;      /* #F6465D */
+    --destructive-foreground: 0 0% 100%;
+    --border: 220 14% 92%;           /* #EAECEF */
+    --radius: 0.75rem;
+
+    /* Semantic Trading Colors (Binance Standard) */
+    --success: 157 87% 40%;          /* #0ECB81 */
+    --danger: 352 85% 58%;           /* #F6465D */
+    --warning: 48 93% 47%;           /* #F0B90B */
+    --info: 48 93% 47%;
+
+    /* Chart tokens */
+    --chart-grid: 220 14% 92%;
+    --chart-text: 220 10% 50%;
+    --chart-axis: 220 14% 82%;
+    --chart-compare-a: #0ECB81;
+    --chart-compare-b: #F0B90B;
+  }
+
+  .dark {
+    /* Dark Mode Surfaces (Binance Official Pro Terminal: #0B0E11 / #181A20) */
+    --background: 220 19% 6%;        /* #0B0E11 */
+    --foreground: 220 15% 93%;       /* #EAECEF */
+    --card: 225 14% 11%;             /* #181A20 */
+    --card-foreground: 220 15% 93%;
+
+    --popover: 225 15% 14%;          /* #1E2329 */
+    --popover-foreground: 220 15% 93%;
+
+    /* Binance Gold Accent */
+    --primary: 48 93% 49%;           /* #F0B90B */
+    --primary-foreground: 220 20% 8%; /* Deep text on gold button (#181A20) */
+
+    --muted: 220 15% 15%;            /* #1E2329 */
+    --muted-foreground: 220 10% 64%; /* #929AA5 (Contrast ratio >= 5.1:1 on #181A20, passes WCAG AA) */
+    --destructive: 352 85% 58%;      /* #F6465D */
+    --destructive-foreground: 0 0% 100%;
+    --border: 220 14% 19%;           /* #2B313A */
+
+    /* Semantic Trading Colors (Binance Standard) */
+    --success: 157 87% 42%;          /* #0ECB81 */
+    --danger: 352 85% 58%;           /* #F6465D */
+    --warning: 48 93% 49%;           /* #F0B90B */
+    --info: 48 93% 49%;
+
+    /* Chart tokens */
+    --chart-grid: 220 16% 12%;
+    --chart-text: 220 10% 50%;
+    --chart-axis: 220 14% 20%;
+    --chart-compare-a: #0ECB81;
+    --chart-compare-b: #F0B90B;
+  }
+
+  * {
+    @apply border-border/80;
+    box-sizing: border-box;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    height: 100dvh;
+    width: 100%;
+    overflow: hidden;
+    margin: 0;
+    padding: 0;
+    scrollbar-gutter: stable;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    overflow-x: hidden;
+  }
+
+  code, kbd, samp, pre, .font-mono {
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Hide native browser spin buttons on number inputs to prevent overlapping with custom suffixes/badges */
+  input[type="number"]::-webkit-inner-spin-button,
+  input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+  input[type="number"] {
+    -moz-appearance: textfield;
+    appearance: textfield;
+  }
+
+  /* Bắt buộc hiển thị con số tài chính dạng Tabular (Monospaced) */
+  .tabular-numbers,
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Smooth scrollbar for webkit */
+  ::-webkit-scrollbar {
+    width: 5px;
+    height: 5px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: hsl(var(--border));
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: hsl(var(--muted-foreground) / 0.5);
+  }
+}
+
+@layer components {
+  /* Robinhood Pill Action Buttons with Binance Theme */
+  .btn-pill {
+    @apply rounded-pill font-bold inline-flex items-center justify-center transition-all duration-150 cursor-pointer select-none active:scale-95 disabled:opacity-50 disabled:pointer-events-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-yellow focus-visible:ring-offset-2 focus-visible:ring-offset-background;
+  }
+  .btn-pill-primary {
+    @apply btn-pill bg-brand-yellow text-[#181A20] hover:bg-brand-yellow-hover active:bg-brand-yellow-active shadow-subtle hover:shadow-glow-yellow;
+  }
+  .btn-pill-buy {
+    @apply btn-pill bg-financial-up text-white hover:brightness-110 active:brightness-95 shadow-subtle hover:shadow-glow-green;
+  }
+  .btn-pill-sell {
+    @apply btn-pill bg-financial-down text-white hover:brightness-110 active:brightness-95 shadow-subtle hover:shadow-glow-red;
+  }
+  .btn-pill-secondary {
+    @apply btn-pill bg-muted text-foreground hover:bg-muted/80 border border-border shadow-subtle;
+  }
+  .btn-pill-ghost {
+    @apply btn-pill bg-transparent text-muted-foreground hover:text-foreground hover:bg-muted/60;
+  }
+  .btn-pill-outline {
+    @apply btn-pill bg-transparent text-foreground hover:bg-muted/50 border border-border;
+  }
+
+  /* Robinhood Glassmorphism Top Navigation */
+  .glass-header {
+    background: hsl(var(--background) / 0.88);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+  }
+
+  /* Robinhood Containers & Cards */
+  .robinhood-card {
+    @apply bg-card border border-border/80 rounded-card-md transition-all shadow-subtle;
+  }
+  .robinhood-card-lg {
+    @apply bg-card border border-border/80 rounded-card-lg transition-all shadow-card;
+  }
+}
+
+/* Animations */
+@keyframes pulse-slide {
+  0%   { transform: translateX(-100%); }
+  50%  { transform: translateX(200%); }
+  100% { transform: translateX(-100%); }
+}
+
+.chat-scroll-container[data-streaming="true"] {
+  overflow-anchor: none;
+}
+
+.katex-display {
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
